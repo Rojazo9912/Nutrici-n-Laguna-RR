@@ -342,3 +342,4 @@ if (stats.errors.length > 0) {
   await writeFile(errorLogPath, JSON.stringify(stats.errors, null, 2), 'utf8');
   console.log(`\n[!] Se guardó el registro de fallos en: ${errorLogPath}`);
 }
+

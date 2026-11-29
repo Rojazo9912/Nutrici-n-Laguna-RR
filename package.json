@@ -10,6 +10,7 @@
     "test": "node --import tsx --test tests/commerce.test.ts tests/database.test.ts tests/email.test.ts",
     "check:setup": "node scripts/check-setup.mjs",
     "db:migrate": "node scripts/migrate.mjs",
+    "whatsapp:catalog": "node --import tsx scripts/export-whatsapp-catalog.mjs",
     "test:http": "node tests/http-smoke.mjs"
   },
   "dependencies": {

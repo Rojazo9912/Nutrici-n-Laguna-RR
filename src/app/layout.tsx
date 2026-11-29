@@ -4,6 +4,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { StoreProvider } from "@/components/StoreProvider";
 import { StoreChrome } from "@/components/StoreChrome";
+import { WhatsAppFloatingButton } from "@/components/WhatsAppFloatingButton";
 
 export const metadata: Metadata = {
   title: "Nutrición Laguna RR | Suplementos Deportivos y Bienestar",
@@ -27,7 +28,7 @@ export default function RootLayout({
         <StoreProvider>
         <StoreChrome><Navbar /></StoreChrome>
         <main className="flex-grow">{children}</main>
-        <StoreChrome><Footer /></StoreChrome>
+        <StoreChrome><WhatsAppFloatingButton /><Footer /></StoreChrome>
         </StoreProvider>
       </body>
     </html>

@@ -5,18 +5,20 @@ import type { Product, ProductVariant, Category, Brand } from '@/types/database.
 import { availableStock, MAX_QUANTITY, parseCart, unitPrice, type CartLine } from '@/lib/commerce';
 
 const STORAGE_KEY = 'laguna-cart-v1';
+type WhatsAppStoreConfig = { enabled: boolean; phone: string; welcomeMessage: string };
 type ResolvedLine = CartLine & { product: Product; variant: ProductVariant; price: number; available: number };
 type Store = {
-  products: Product[]; categories: Category[]; brands: Brand[]; loading: boolean; error: string;
+  products: Product[]; categories: Category[]; brands: Brand[]; whatsapp: WhatsAppStoreConfig; loading: boolean; error: string;
   lines: CartLine[]; items: ResolvedLine[]; count: number; subtotal: number; shipping: number;
   add: (product: Product, variant?: ProductVariant) => boolean;
   update: (variantId: string, quantity: number) => void;
   remove: (variantId: string) => void; clear: () => void; reload: () => Promise<void>;
 };
 const Context = createContext<Store | null>(null);
+const DEFAULT_WA: WhatsAppStoreConfig = { enabled: false, phone: '', welcomeMessage: '' };
 
 export function StoreProvider({ children }: { children: ReactNode }) {
-  const [catalog, setCatalog] = useState<{ products: Product[]; categories: Category[]; brands: Brand[] }>({ products: [], categories: [], brands: [] });
+  const [catalog, setCatalog] = useState<{ products: Product[]; categories: Category[]; brands: Brand[]; whatsapp?: WhatsAppStoreConfig }>({ products: [], categories: [], brands: [], whatsapp: DEFAULT_WA });
   const [lines, setLines] = useState<CartLine[]>([]);
   const [hydrated, setHydrated] = useState(false);
   const [loading, setLoading] = useState(true);
@@ -72,7 +74,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     if (!item || !Number.isInteger(quantity)) return;
     setLines(previous => previous.map(line => line.variantId === variantId ? { ...line, quantity: Math.max(1, Math.min(quantity, MAX_QUANTITY, item.available)) } : line));
   };
-  return <Context.Provider value={{ ...catalog, loading: loading || !hydrated, error, lines, items, subtotal, shipping: subtotal > 0 && subtotal < 1500 ? 150 : 0, count: lines.reduce((sum, line) => sum + line.quantity, 0), add, update, remove: id => setLines(previous => previous.filter(line => line.variantId !== id)), clear: () => setLines([]), reload }}>{children}</Context.Provider>;
+  return <Context.Provider value={{ ...catalog, whatsapp: catalog.whatsapp ?? DEFAULT_WA, loading: loading || !hydrated, error, lines, items, subtotal, shipping: subtotal > 0 && subtotal < 1500 ? 150 : 0, count: lines.reduce((sum, line) => sum + line.quantity, 0), add, update, remove: id => setLines(previous => previous.filter(line => line.variantId !== id)), clear: () => setLines([]), reload }}>{children}</Context.Provider>;
 }
 
 export function useStore() {

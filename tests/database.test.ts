@@ -29,6 +29,7 @@ before(async () => {
   await db.exec(await readFile('supabase/migrations/05_order_fulfillment.sql','utf8'));
   await db.exec(await readFile('supabase/migrations/06_privacy_and_limits.sql','utf8'));
   await db.exec(await readFile('supabase/migrations/07_admin_operations.sql','utf8'));
+  await db.exec(await readFile('supabase/migrations/08_whatsapp_commerce.sql','utf8'));
   await db.exec(`UPDATE public.inventory_lots SET expiration_date = CURRENT_DATE + 365;
     INSERT INTO auth.users(id,email) VALUES('${user}','one@example.com'),('${other}','two@example.com');
     INSERT INTO public.site_content(key,content) VALUES('privacidad','{"version":"test-v1","body":"Aviso de prueba local"}');
@@ -274,4 +275,35 @@ test('the dashboard summarizes sales, statuses and stock alerts', async () => {
   assert.equal(summary.by_status.pagado,1);
   assert.ok(summary.low_stock.length >= 1);
   assert.equal(summary.top_products.length,1);
+});
+test('WhatsApp orders reserve FEFO lots without online gateway and support audited admin confirmation or cancellation', async () => {
+  const key1 = randomUUID();
+  const customer = JSON.stringify({ fullName:'Carlos',email:'carlos@example.com',phone:'8711234567',street:'Av Juárez 10',city:'Torreón',state:'Coahuila',postalCode:'27000' });
+  const waOrder = (await db.query<{ value: Order & { payment_method: string } }>('SELECT public.create_whatsapp_order($1,$2,$3,$4,$5::JSONB,$6::JSONB,$7,$8) value',[key1,'wa-hash-1','guest-wa',null,items(3),customer,'','test-v1'])).rows[0].value;
+  assert.equal(waOrder.payment_method, 'whatsapp');
+  assert.equal(waOrder.status, 'pendiente');
+  assert.deepEqual(await stock(), { stock_available: 45, stock_reserved: 3 });
+
+  // Non-admin cannot confirm or cancel WhatsApp orders, and anon cannot execute privileged RPCs
+  await rejects("SELECT public.confirm_whatsapp_payment($1,$2,'SPEI-123')",[waOrder.id,other],/FORBIDDEN/);
+  assert.equal((await db.query<{ allowed: boolean }>(`SELECT has_function_privilege('anon','public.create_whatsapp_order(UUID,TEXT,TEXT,UUID,JSONB,JSONB,TEXT,TEXT)','EXECUTE') allowed`)).rows[0].allowed, false);
+
+  await asAdmin();
+  await rejects("SELECT public.confirm_whatsapp_payment($1,$2,'')",[waOrder.id,user],/REFERENCE_REQUIRED/);
+  await db.query("SELECT public.confirm_whatsapp_payment($1,$2,'SPEI-998877')",[waOrder.id,user]);
+  assert.deepEqual(await stock(), { stock_available: 42, stock_reserved: 0 });
+  assert.equal((await db.query<{ status: string }>('SELECT status FROM public.orders WHERE id=$1',[waOrder.id])).rows[0].status, 'pagado');
+  assert.equal((await db.query("SELECT id FROM public.admin_audit_logs WHERE action='confirm_whatsapp_payment'")).rows.length, 1);
+
+  // Cancellation releases reserved stock, FEFO lots, and single-use coupons
+  const key2 = randomUUID();
+  const waCancel = (await db.query<{ value: Order }>('SELECT public.create_whatsapp_order($1,$2,$3,$4,$5::JSONB,$6::JSONB,$7,$8) value',[key2,'wa-hash-2','guest-wa',null,items(2),customer,'TEST10','test-v1'])).rows[0].value;
+  assert.deepEqual(await stock(), { stock_available: 42, stock_reserved: 2 });
+  await db.query("SELECT public.cancel_whatsapp_order($1,$2,'Cliente canceló por WhatsApp')",[waCancel.id,user]);
+  assert.deepEqual(await stock(), { stock_available: 42, stock_reserved: 0 });
+  assert.equal((await db.query<{ times_used: number }>("SELECT times_used FROM public.coupons WHERE code='TEST10'")).rows[0].times_used, 0);
+
+  // WhatsApp config is stored safely and readable on site_content
+  await db.query("SELECT public.save_whatsapp_config($1,'528711234567','1234567890','Hola Laguna RR',TRUE)",[user]);
+  assert.equal((await db.query<{ p: string }>("SELECT content->>'phone' p FROM public.site_content WHERE key='whatsapp'")).rows[0].p, '528711234567');
 });

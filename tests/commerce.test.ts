@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import { createHmac } from 'node:crypto';
 import { availableStock, parseCart, unitPrice, validateCheckout, validateItems } from '../src/lib/commerce';
 import { verifyMercadoSignature } from '../src/lib/payment-signature';
+import { buildWhatsAppSupplementCatalog, renderWhatsAppCatalogCsv } from '../src/lib/whatsapp-catalog';
+import { buildWhatsAppUrl, normalizeWhatsAppPhone } from '../src/lib/whatsapp';
 import type { Product, ProductVariant } from '../src/types/database.types';
 
 const id = '40000000-0000-0000-0000-000000000001';
@@ -41,4 +43,50 @@ test('webhook verifies the signed payment ID and rejects forged/replayed signatu
   assert.equal(verifyMercadoSignature('test-sha256-signature','request-1','123',secret,now),false);
   assert.equal(verifyMercadoSignature(`ts=${ts},v1=xx`,'request-1','123',secret,now),false);
   assert.equal(verifyMercadoSignature(null,null,'123',secret,now),false);
+});
+test('WhatsApp phone normalization and supplement catalog feed filter restricted and watermarked items', () => {
+  assert.equal(normalizeWhatsAppPhone('(871) 123-4567'), '528711234567');
+  assert.equal(normalizeWhatsAppPhone('+52 1 871 123 4567'), '5218711234567');
+  assert.equal(normalizeWhatsAppPhone('123'), '');
+  assert.equal(buildWhatsAppUrl('8711234567', 'Hola mundo'), 'https://wa.me/528711234567?text=Hola%20mundo');
+
+  const validSupplement = {
+    id: '10000000-0000-0000-0000-000000000001',
+    name: '=Whey Isolate 5 lbs',
+    slug: 'whey-isolate-5-lbs',
+    description_short: 'Proteína aislada de suero',
+    description_long: null,
+    price_regular: 1599,
+    price_promo: 1399,
+    commercial_status: 'activo',
+    regulatory_status: 'aprobado',
+    brand: { name: 'Optimum Nutrition' },
+    category: { name: 'Proteínas' },
+    images: [{ image_url: 'https://example.supabase.co/storage/v1/object/public/products/1/official-clean.png', is_primary: true }],
+    variants: [{ id, sku: 'ON-ISO-5LB', flavor: 'Chocolate', size: '5 lbs', stock_available: 12, stock_reserved: 2, price_override: null }],
+  } as unknown as Product;
+
+  const restrictedItem = {
+    ...validSupplement,
+    id: '10000000-0000-0000-0000-000000000002',
+    name: 'Primobolan Depot Ampolleta 100mg',
+  } as unknown as Product;
+
+  const watermarkedHostItem = {
+    ...validSupplement,
+    id: '10000000-0000-0000-0000-000000000003',
+    images: [{ image_url: 'https://www.nutricionextrema.com/prods/1.jpg', is_primary: true }],
+  } as unknown as Product;
+
+  const result = buildWhatsAppSupplementCatalog([validSupplement, restrictedItem, watermarkedHostItem], 'https://tienda.test');
+  assert.equal(result.items.length, 1);
+  assert.equal(result.stats.excludedRegulatory, 1);
+  assert.equal(result.stats.excludedMissingImage, 1);
+  assert.equal(result.items[0].price, '1599.00 MXN');
+  assert.equal(result.items[0].sale_price, '1399.00 MXN');
+  assert.equal(result.items[0].availability, 'in stock');
+  assert.equal(result.items[0].inventory, 10);
+
+  const csv = renderWhatsAppCatalogCsv(result.items);
+  assert.match(csv, /"'=Whey Isolate 5 lbs"/); // CSV formula injection neutralized
 });

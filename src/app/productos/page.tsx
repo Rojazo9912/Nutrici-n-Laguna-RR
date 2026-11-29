@@ -53,14 +53,16 @@ function Catalog() {
     } else if (sortBy === 'name-asc') {
       list.sort((a, b) => a.name.localeCompare(b.name));
     } else {
-      // Featured default: stock first, then products with images
+      // Featured default: stock first, then verified HD images, then standard images
       list.sort((a, b) => {
         const aStock = availableStock(a.variants?.[0]) > 0 ? 1 : 0;
         const bStock = availableStock(b.variants?.[0]) > 0 ? 1 : 0;
         if (aStock !== bStock) return bStock - aStock;
-        const aHasImg = (a.images?.length ?? 0) > 0 ? 1 : 0;
-        const bHasImg = (b.images?.length ?? 0) > 0 ? 1 : 0;
-        return bHasImg - aHasImg;
+        const aUrl = a.images?.[0]?.image_url || '';
+        const bUrl = b.images?.[0]?.image_url || '';
+        const aRank = /(hd-1|official-clean|web-1)\./i.test(aUrl) ? 2 : aUrl ? 1 : 0;
+        const bRank = /(hd-1|official-clean|web-1)\./i.test(bUrl) ? 2 : bUrl ? 1 : 0;
+        return bRank - aRank;
       });
     }
 

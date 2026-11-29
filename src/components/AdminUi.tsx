@@ -2,7 +2,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type FormEvent, type ReactNode } from 'react';
 import { useRouter, usePathname } from 'next/navigation';
 import Link from 'next/link';
-import { Boxes, ExternalLink, FileText, Layers, LayoutDashboard, Menu, Package, ScrollText, ShieldCheck, ShoppingBag, Ticket, Users, X, CheckCircle2, AlertCircle } from 'lucide-react';
+import { Boxes, ExternalLink, FileText, Layers, LayoutDashboard, Menu, MessageCircle, Package, ScrollText, ShieldCheck, ShoppingBag, Ticket, Users, X, CheckCircle2, AlertCircle } from 'lucide-react';
 
 /* ------------------------------------------------------------------ Toasts */
 type Toast = { id: number; kind: 'ok' | 'error'; text: string };
@@ -27,7 +27,7 @@ function ToastProvider({ children }: { children: ReactNode }) {
 export type AdminBadges = { orders?: number; products?: number; arco?: number };
 const GROUPS: { title: string; items: { href: string; label: string; icon: typeof Package; badge?: keyof AdminBadges }[] }[] = [
   { title: 'Operación', items: [{ href: '/admin', label: 'Tablero', icon: LayoutDashboard }, { href: '/admin/pedidos', label: 'Pedidos', icon: Package, badge: 'orders' }, { href: '/admin/inventario', label: 'Inventario', icon: Boxes }] },
-  { title: 'Catálogo', items: [{ href: '/admin/productos', label: 'Productos', icon: ShoppingBag, badge: 'products' }, { href: '/admin/taxonomia', label: 'Marcas y categorías', icon: Layers }, { href: '/admin/cupones', label: 'Cupones', icon: Ticket }] },
+  { title: 'Catálogo', items: [{ href: '/admin/productos', label: 'Productos', icon: ShoppingBag, badge: 'products' }, { href: '/admin/whatsapp', label: 'WhatsApp Business', icon: MessageCircle }, { href: '/admin/taxonomia', label: 'Marcas y categorías', icon: Layers }, { href: '/admin/cupones', label: 'Cupones', icon: Ticket }] },
   { title: 'Clientes y cumplimiento', items: [{ href: '/admin/clientes', label: 'Clientes', icon: Users }, { href: '/admin/arco', label: 'Solicitudes ARCO', icon: ShieldCheck, badge: 'arco' }, { href: '/admin/contenido', label: 'Contenido y avisos', icon: FileText }, { href: '/admin/auditoria', label: 'Auditoría', icon: ScrollText }] },
 ];
 

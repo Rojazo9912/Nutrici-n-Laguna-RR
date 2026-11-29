@@ -14,7 +14,7 @@ interface ProductCardProps {
 
 export const ProductCard: React.FC<ProductCardProps> = ({ product, onAddToCart }) => {
   const [justAdded, setJustAdded] = useState(false);
-  const primaryImage = product.images?.[0]?.image_url || 'https://images.unsplash.com/photo-1579722821273-0f6c7d44362f?auto=format&fit=crop&q=80&w=800';
+  const primaryImage = product.images?.[0]?.image_url || '';
   const mainVariant = product.variants?.[0];
   const currentPrice = unitPrice(product, mainVariant);
   const regularPrice = product.price_regular;
@@ -62,13 +62,25 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onAddToCart }
           </div>
         )}
 
-        <Image
-          src={primaryImage}
-          alt={product.name}
-          fill
-          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          className="object-contain p-4 group-hover:scale-108 transition-transform duration-500 ease-out"
-        />
+        {primaryImage ? (
+          <Image
+            src={primaryImage}
+            alt={product.name}
+            fill
+            quality={90}
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+            className="object-contain p-4 group-hover:scale-108 transition-transform duration-500 ease-out"
+          />
+        ) : (
+          <div className="flex flex-col items-center justify-center gap-2 text-center px-4 select-none">
+            <div className="w-16 h-16 rounded-full overflow-hidden border border-red-600/50 bg-black shadow-lg">
+              <img src="/logo.jpg" alt="Nutrición Laguna RR" className="w-full h-full object-cover opacity-90" />
+            </div>
+            <span className="text-[11px] font-bold uppercase tracking-widest text-zinc-400">
+              {product.brand?.name || 'Suplemento'}
+            </span>
+          </div>
+        )}
       </div>
 
       {/* Product Information */}

@@ -1,8 +1,18 @@
+'use client';
+
 import React from 'react';
 import Link from 'next/link';
 import { ShieldCheck, Lock, Truck, RefreshCw } from 'lucide-react';
+import { useStore } from '@/components/StoreProvider';
+import { buildWhatsAppUrl } from '@/lib/whatsapp';
 
 export const Footer: React.FC = () => {
+  const { whatsapp } = useStore();
+  const waHref = whatsapp.enabled && whatsapp.phone
+    ? buildWhatsAppUrl(whatsapp.phone, whatsapp.welcomeMessage)
+    : /^\d{10,15}$/.test(process.env.NEXT_PUBLIC_WHATSAPP ?? '')
+      ? `https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP}`
+      : '';
   return (
     <footer className="bg-zinc-950 text-slate-400 border-t border-red-950/60 text-sm mt-20">
       
@@ -79,7 +89,7 @@ export const Footer: React.FC = () => {
             <li><Link href="/devoluciones" className="hover:text-red-500">Devoluciones</Link></li>
             <li><Link href="/faq" className="hover:text-red-500">Preguntas frecuentes</Link></li>
             <li><Link href="/contacto" className="hover:text-red-500">Contacto</Link></li>
-            {/^\d{10,15}$/.test(process.env.NEXT_PUBLIC_WHATSAPP ?? '') && <li><a href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP}`} target="_blank" rel="noopener noreferrer" className="hover:text-red-500">Atención por WhatsApp</a></li>}
+            {waHref && <li><a href={waHref} target="_blank" rel="noopener noreferrer" className="hover:text-emerald-400 text-emerald-400 font-medium">Atención por WhatsApp</a></li>}
           </ul>
         </div>
 

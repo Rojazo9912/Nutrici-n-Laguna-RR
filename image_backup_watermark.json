@@ -9148,5 +9148,2228 @@
   "display_order": 1,
   "is_primary": true,
   "created_at": "2026-10-30T20:04:29.843859+00:00"
+ },
+ {
+  "id": "06ab6412-ae3a-4718-ae61-321116419842",
+  "product_id": "8d1e83a1-b56d-4d09-8da5-c0b88135c1ce",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/8d1e83a1-b56d-4d09-8da5-c0b88135c1ce/1.jpg",
+  "alt_text": "Inbiozyme - Encimas bioactivas - Combate adiposidad localizada, celulitis, flacidez y también papada!",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:42:04.10072+00:00"
+ },
+ {
+  "id": "4d2993b3-7bd3-4c1e-84b9-126929b10fef",
+  "product_id": "26e56f7b-61b8-4ead-9b67-bff6a3a3879a",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/26e56f7b-61b8-4ead-9b67-bff6a3a3879a/1.jpg",
+  "alt_text": "SBS PLUS - Formula mejorada de sbs para bajar de peso y reducción de talla. (Tratamiento 16 dias)",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:49.12606+00:00"
+ },
+ {
+  "id": "871ab90a-810d-4bfe-aec6-be7fbe6df216",
+  "product_id": "4145b76e-dd5a-4f9f-aae7-682d8288469c",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/4145b76e-dd5a-4f9f-aae7-682d8288469c/1.jpg",
+  "alt_text": "Ácido Hialurónico 5ml. Mesoestetic",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:12.333209+00:00"
+ },
+ {
+  "id": "89034500-cbd2-449d-b75a-c3169fcd9162",
+  "product_id": "869f1912-7223-4920-8d6e-9a040fdaf700",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/869f1912-7223-4920-8d6e-9a040fdaf700/1.jpg",
+  "alt_text": "Alcachofera (Chopyntol o Cynara) Mesoestetic",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:12.919368+00:00"
+ },
+ {
+  "id": "dd73535d-9c3d-4ba6-a005-2577cd3fcd9a",
+  "product_id": "ba920552-1b59-48f1-af00-5ce3985e39cf",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/ba920552-1b59-48f1-af00-5ce3985e39cf/1.jpg",
+  "alt_text": "Silicio Orgánico 0.5% Precursor de colágeno y elastina. Mesofrance",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:32.352746+00:00"
+ },
+ {
+  "id": "fddc0bca-b2e4-47fc-8a15-6abe12341ff6",
+  "product_id": "ba920552-1b59-48f1-af00-5ce3985e39cf",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/ba920552-1b59-48f1-af00-5ce3985e39cf/2.jpg",
+  "alt_text": "Silicio Orgánico 0.5% Precursor de colágeno y elastina. Mesofrance",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:48:32.754039+00:00"
+ },
+ {
+  "id": "f5b5cbfb-3cc0-43fa-b2ad-8afb4c50864e",
+  "product_id": "415ffc96-6016-49ac-b6bb-314dbfb60bdb",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/415ffc96-6016-49ac-b6bb-314dbfb60bdb/1.jpg",
+  "alt_text": "Mesohyal Acico Hialuronico No Reticulado 3 ml. Mesoestetic",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:50:51.598088+00:00"
+ },
+ {
+  "id": "a585e26e-38cd-4d41-a1ac-6facb3c5c1e7",
+  "product_id": "2af7d053-330c-4bac-aee9-dc3bcdf8228b",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/2af7d053-330c-4bac-aee9-dc3bcdf8228b/1.jpg",
+  "alt_text": "Gluteofirm - Reafirmante de glúteos que aumenta sus células. Mesofrance",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:50:59.81259+00:00"
+ },
+ {
+  "id": "196477cf-1a70-4d33-af1b-a2d7cfb5cd9e",
+  "product_id": "d885f618-2030-4174-bc59-49a046baeb3b",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/d885f618-2030-4174-bc59-49a046baeb3b/1.jpg",
+  "alt_text": "Dream Tan F1 Gold/Brown",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:07:19.949187+00:00"
+ },
+ {
+  "id": "9ca2d2b7-ccdb-41b2-b379-38a8a0aae6b6",
+  "product_id": "e2f56405-47da-4c04-9a93-dea83cbcb221",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/e2f56405-47da-4c04-9a93-dea83cbcb221/2.jpg",
+  "alt_text": "Mesohyal NCTC109. Mesoestetic",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:50:52.559498+00:00"
+ },
+ {
+  "id": "eb407bcd-32c1-4caf-82c5-c932f39cf958",
+  "product_id": "e2f56405-47da-4c04-9a93-dea83cbcb221",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/e2f56405-47da-4c04-9a93-dea83cbcb221/1.jpg",
+  "alt_text": "Mesohyal NCTC109. Mesoestetic",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:50:52.214969+00:00"
+ },
+ {
+  "id": "f62b79e9-def6-48df-89ff-decf72befde3",
+  "product_id": "55c6f118-4036-41a4-9726-3ac332789cb2",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/55c6f118-4036-41a4-9726-3ac332789cb2/1.jpg",
+  "alt_text": "Thiomucase Crema",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:12.615935+00:00"
+ },
+ {
+  "id": "d0a73ff1-f80b-4903-a016-3f5e1b10e0ef",
+  "product_id": "1265827f-ee2e-4f29-b91a-8a0f6abd7fdd",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/1265827f-ee2e-4f29-b91a-8a0f6abd7fdd/1.jpg",
+  "alt_text": "Metabolites 40 Ampolletas 1ra Calidad SimilDiet",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:40:29.996076+00:00"
+ },
+ {
+  "id": "b5fbb6ed-a003-453c-b37f-e58d329d29d8",
+  "product_id": "1265827f-ee2e-4f29-b91a-8a0f6abd7fdd",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/1265827f-ee2e-4f29-b91a-8a0f6abd7fdd/2.jpg",
+  "alt_text": "Metabolites 40 Ampolletas 1ra Calidad SimilDiet",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:40:30.35616+00:00"
+ },
+ {
+  "id": "69f1531e-b851-4b09-9d79-a389c34af140",
+  "product_id": "db2eceae-5acd-44e0-a54c-66bf428d3698",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/db2eceae-5acd-44e0-a54c-66bf428d3698/1.jpg",
+  "alt_text": "Primobolan Depot ® Mexico",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:40:32.704403+00:00"
+ },
+ {
+  "id": "a6f5742d-6170-465d-8886-2b3490d28877",
+  "product_id": "9cdc2ff6-3107-4ccc-91e1-71cb921b52f7",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/9cdc2ff6-3107-4ccc-91e1-71cb921b52f7/1.jpg",
+  "alt_text": "Equipoise Zoetis-Pfizer 50 mg x 50 ml - Boldenona 100% Original.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:41:48.198186+00:00"
+ },
+ {
+  "id": "e8e5e9ed-e5ef-47b8-993b-66ff1f7a9487",
+  "product_id": "d8099429-a7d6-4c8d-9313-557c6df050f6",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/d8099429-a7d6-4c8d-9313-557c6df050f6/1.jpg",
+  "alt_text": "Proviron Masterolona 25 mg x 20 tabletas. Bayer Original!",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:41:50.634054+00:00"
+ },
+ {
+  "id": "8ee84123-09e5-4913-a102-2861510835e2",
+  "product_id": "d8099429-a7d6-4c8d-9313-557c6df050f6",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/d8099429-a7d6-4c8d-9313-557c6df050f6/2.jpg",
+  "alt_text": "Proviron Masterolona 25 mg x 20 tabletas. Bayer Original!",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:41:50.990635+00:00"
+ },
+ {
+  "id": "917ae88c-dd01-4c75-84ea-233d1539a99b",
+  "product_id": "2125a4a5-73ea-41b1-8078-c721c3ac63c2",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/2125a4a5-73ea-41b1-8078-c721c3ac63c2/1.jpg",
+  "alt_text": "Lipotrofin & Metabolites Combo!! Unico SimilDiet",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:41:30.486125+00:00"
+ },
+ {
+  "id": "e6c30ae7-64ef-4019-b2b0-a46027a04256",
+  "product_id": "2125a4a5-73ea-41b1-8078-c721c3ac63c2",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/2125a4a5-73ea-41b1-8078-c721c3ac63c2/2.jpg",
+  "alt_text": "Lipotrofin & Metabolites Combo!! Unico SimilDiet",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:41:30.916793+00:00"
+ },
+ {
+  "id": "3377c9c7-dbcb-4fc6-afe1-29d52d53eb61",
+  "product_id": "5f9980ef-d4ef-4252-9f73-9da52329b3f5",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/5f9980ef-d4ef-4252-9f73-9da52329b3f5/1.jpg",
+  "alt_text": "Natural A 10,000 IU 100 Caps - Vitamina A. Betancourt Essentials",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:13.139237+00:00"
+ },
+ {
+  "id": "5fa343ce-a3bc-4466-8f12-b646b15b88f3",
+  "product_id": "c8ed5f0c-74c8-4d21-9a02-d814e5d5ae51",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/c8ed5f0c-74c8-4d21-9a02-d814e5d5ae51/1.jpg",
+  "alt_text": "Triac 10 ampolletas 5 ml. Tratamiento Reductivo. Mesofrance",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:42:26.02541+00:00"
+ },
+ {
+  "id": "c1309402-b72b-48a2-befe-96fcb2d69738",
+  "product_id": "25f85508-f004-4ec3-90c1-a6acf81886ec",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/25f85508-f004-4ec3-90c1-a6acf81886ec/1.jpg",
+  "alt_text": "Triac 10 ampolletas inyectables 5ml",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:42:28.799432+00:00"
+ },
+ {
+  "id": "825c461a-da5c-4316-bd4f-495830f35429",
+  "product_id": "928f7033-3c23-4562-9ccd-3ca202059d97",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/928f7033-3c23-4562-9ccd-3ca202059d97/1.jpg",
+  "alt_text": "HMB 1000 mg (beta-hidroxy-beta- metilbutirato). BHP Nutrition",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:13.468249+00:00"
+ },
+ {
+  "id": "0619a192-7c57-4727-8271-3f8853dcda41",
+  "product_id": "9d90f0dd-3bfd-46a4-b1f3-2bed5cc8fde0",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/9d90f0dd-3bfd-46a4-b1f3-2bed5cc8fde0/1.jpg",
+  "alt_text": "L-Carnitina - Elimina grasa localizada moldeando tu figura. Mesoestetic",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:42:28.070906+00:00"
+ },
+ {
+  "id": "9aa74f07-e3ec-4d3e-bfd3-71eb53497c04",
+  "product_id": "098ff912-fb4f-42c7-bf24-09546f1a96ac",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/098ff912-fb4f-42c7-bf24-09546f1a96ac/1.jpg",
+  "alt_text": "Extracto de Alcachofa - Elimina grasa acumulada y celulitis. Mesoestetic.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:42:29.460683+00:00"
+ },
+ {
+  "id": "f37436b9-533d-4dd5-8eae-3e5244302e48",
+  "product_id": "a455b71c-ba6a-49ac-abf9-0e23ab0e65cb",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/a455b71c-ba6a-49ac-abf9-0e23ab0e65cb/1.jpg",
+  "alt_text": "Grascontrol Doble Efecto - Extracto de Alcahofa & L-Carnitina",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:42:30.111885+00:00"
+ },
+ {
+  "id": "67e5b0ba-bcc7-49b2-9331-3da137771614",
+  "product_id": "c34df23e-731c-4de0-a89e-e490e7199583",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/c34df23e-731c-4de0-a89e-e490e7199583/1.jpg",
+  "alt_text": "Musclebig Reafirmante 40 ampolletas SimilDiet",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:42:38.52883+00:00"
+ },
+ {
+  "id": "5d2856c0-212e-46ba-9d60-a3edc5f29c17",
+  "product_id": "1aa7dc68-1052-4851-bce3-0642df9b32e1",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/1aa7dc68-1052-4851-bce3-0642df9b32e1/1.jpg",
+  "alt_text": "Super Pack Boldenona 300mg 10ml 5 viales",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:42:42.390288+00:00"
+ },
+ {
+  "id": "dd1d0db6-644d-43d7-9dc8-74414c232409",
+  "product_id": "f893d23c-2597-4088-8508-e3d83e9542e9",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/f893d23c-2597-4088-8508-e3d83e9542e9/1.jpg",
+  "alt_text": "Super Pack Test 250 Testosterona 250mg 5 viales.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:42:43.026816+00:00"
+ },
+ {
+  "id": "0049acfd-642c-494d-bb94-8bb862443049",
+  "product_id": "1e6946e0-fb78-4baf-b5e5-22e68825276c",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/1e6946e0-fb78-4baf-b5e5-22e68825276c/1.jpg",
+  "alt_text": "GONAFORTE - HCG - Gonadotropina Corionica Liofilizada. Parfarm.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:42:56.012571+00:00"
+ },
+ {
+  "id": "f58cefeb-059a-47a6-a3db-75ef9f5a7f75",
+  "product_id": "1e6946e0-fb78-4baf-b5e5-22e68825276c",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/1e6946e0-fb78-4baf-b5e5-22e68825276c/2.jpg",
+  "alt_text": "GONAFORTE - HCG - Gonadotropina Corionica Liofilizada. Parfarm.",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:42:56.354873+00:00"
+ },
+ {
+  "id": "f8f8bca2-969b-4e64-9cdb-e70d52583bac",
+  "product_id": "d8794e36-6639-475c-8260-07d6049a6197",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/d8794e36-6639-475c-8260-07d6049a6197/1.jpg",
+  "alt_text": "Lipotrofin y Metabolites - Super Combo! SimilDiet",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:42:35.821516+00:00"
+ },
+ {
+  "id": "21139e9f-49df-42b1-8a55-a9f463e56406",
+  "product_id": "a899bdc9-c1a1-410e-bf43-5619577db5a0",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/a899bdc9-c1a1-410e-bf43-5619577db5a0/1.jpg",
+  "alt_text": "EsteticDiet Pack Anticelulitis + Antigrasa + Antiflacidez",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:42:37.745518+00:00"
+ },
+ {
+  "id": "d6183ba7-a0d0-4380-b9a8-d10cfb917b45",
+  "product_id": "dc03c59b-eed1-4be0-9e75-100598ab44bf",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/dc03c59b-eed1-4be0-9e75-100598ab44bf/1.jpg",
+  "alt_text": "Super Pack 5 piezas de SBS Control ó Forte",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:42:43.930167+00:00"
+ },
+ {
+  "id": "b5428df1-8d63-421c-8750-fea4cf3d9939",
+  "product_id": "6828de20-69b3-4d6d-b71a-43d1fc1113c2",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/6828de20-69b3-4d6d-b71a-43d1fc1113c2/1.jpg",
+  "alt_text": "Vitamina B-12 1000mg. 100 Tabs. Betancourt Essentials",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:14.074387+00:00"
+ },
+ {
+  "id": "330c940c-82f4-44e9-a3d3-1872923de56c",
+  "product_id": "6828de20-69b3-4d6d-b71a-43d1fc1113c2",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/6828de20-69b3-4d6d-b71a-43d1fc1113c2/2.jpg",
+  "alt_text": "Vitamina B-12 1000mg. 100 Tabs. Betancourt Essentials",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:14.074387+00:00"
+ },
+ {
+  "id": "a8662848-f619-4b93-b38e-9972165693ff",
+  "product_id": "aa3512e2-7ab3-44a9-8810-d2ed61570f76",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/aa3512e2-7ab3-44a9-8810-d2ed61570f76/1.jpg",
+  "alt_text": "Combo Liposin-Lipofase & Liposintrol Antigrasa, Anticelulitis y Reafirmante",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:43:05.64667+00:00"
+ },
+ {
+  "id": "292e82fc-105e-461a-942f-deb94dcfeed2",
+  "product_id": "7b427da8-c13d-416e-8357-75a57a7f8f89",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/7b427da8-c13d-416e-8357-75a57a7f8f89/1.jpg",
+  "alt_text": "TAXUS (30 tabs) Tamoxifeno 20mg",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:43:19.02995+00:00"
+ },
+ {
+  "id": "e7a07d55-bada-43d5-966b-5a04300a818b",
+  "product_id": "26430ef9-cfa7-4b72-9757-c5f655b76df9",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/26430ef9-cfa7-4b72-9757-c5f655b76df9/1.jpg",
+  "alt_text": "STACK ABC - Construcción de masa muscular. Labrada",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:43:13.381363+00:00"
+ },
+ {
+  "id": "aa60292d-caed-4b48-8376-32d9a968080e",
+  "product_id": "26430ef9-cfa7-4b72-9757-c5f655b76df9",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/26430ef9-cfa7-4b72-9757-c5f655b76df9/2.jpg",
+  "alt_text": "STACK ABC - Construcción de masa muscular. Labrada",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:43:13.715512+00:00"
+ },
+ {
+  "id": "39725867-2b34-4a8c-b3b1-f1e692f80c3f",
+  "product_id": "1c31df42-367b-48b0-9f77-c11deba119e5",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/1c31df42-367b-48b0-9f77-c11deba119e5/1.jpg",
+  "alt_text": "Dream Tan F2 Red/Bronze",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:14.358761+00:00"
+ },
+ {
+  "id": "885a378c-a921-4c98-abd3-31ab198e819b",
+  "product_id": "a303cb5a-b1b9-43bd-af2d-4b7c7d8fbfec",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/a303cb5a-b1b9-43bd-af2d-4b7c7d8fbfec/1.jpg",
+  "alt_text": "Kit de Aumento de Masa Muscular Avanzado",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:43:18.095657+00:00"
+ },
+ {
+  "id": "31d927b3-6cdf-4342-b82f-c887a3a40dfc",
+  "product_id": "08b0149c-9f25-4f53-a77b-42266953a3e7",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/08b0149c-9f25-4f53-a77b-42266953a3e7/1.jpg",
+  "alt_text": "Legalon 20 tabs 70mg (Silimarina)",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:43:19.666434+00:00"
+ },
+ {
+  "id": "69fd9a8e-6ee8-4232-8001-77364e9402b0",
+  "product_id": "be9a5ec0-e0d0-4995-8e9a-fa8fca6b6d04",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/be9a5ec0-e0d0-4995-8e9a-fa8fca6b6d04/1.jpg",
+  "alt_text": "Otesaly 50 UI. Toxina Botulínica (botox 50 ui).",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:43:29.485929+00:00"
+ },
+ {
+  "id": "9037df8f-c0e2-44ad-8a5e-90ba14967d9c",
+  "product_id": "be9a5ec0-e0d0-4995-8e9a-fa8fca6b6d04",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/be9a5ec0-e0d0-4995-8e9a-fa8fca6b6d04/2.jpg",
+  "alt_text": "Otesaly 50 UI. Toxina Botulínica (botox 50 ui).",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:43:29.880766+00:00"
+ },
+ {
+  "id": "a06f0080-e40e-4056-a54c-19bed5b55d5c",
+  "product_id": "4cd0dde3-56f3-4e0d-b378-0ee8fab98519",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/4cd0dde3-56f3-4e0d-b378-0ee8fab98519/1.jpg",
+  "alt_text": "Otesaly 100 UI. Toxina Botulínica (botox 100 ui).",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:43:30.894414+00:00"
+ },
+ {
+  "id": "aadd6b17-08dd-4f09-97bb-642793b78818",
+  "product_id": "4cd0dde3-56f3-4e0d-b378-0ee8fab98519",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/4cd0dde3-56f3-4e0d-b378-0ee8fab98519/2.jpg",
+  "alt_text": "Otesaly 100 UI. Toxina Botulínica (botox 100 ui).",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:43:31.341581+00:00"
+ },
+ {
+  "id": "238e27ff-997f-453f-b6aa-1285dcf90c17",
+  "product_id": "4cd0dde3-56f3-4e0d-b378-0ee8fab98519",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/4cd0dde3-56f3-4e0d-b378-0ee8fab98519/3.jpg",
+  "alt_text": "Otesaly 100 UI. Toxina Botulínica (botox 100 ui).",
+  "display_order": 3,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:43:31.991312+00:00"
+ },
+ {
+  "id": "bf2b5ee9-9e26-46f6-838e-b9a392a36138",
+  "product_id": "ad34e5d1-8a33-4709-b7e1-c67201af42a7",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/ad34e5d1-8a33-4709-b7e1-c67201af42a7/1.jpg",
+  "alt_text": "Grascontrol Alcachofa 20 Ampolletas.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:43:33.207312+00:00"
+ },
+ {
+  "id": "0ebbb10c-9260-4f20-bf21-4026a08a472e",
+  "product_id": "ad34e5d1-8a33-4709-b7e1-c67201af42a7",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/ad34e5d1-8a33-4709-b7e1-c67201af42a7/2.jpg",
+  "alt_text": "Grascontrol Alcachofa 20 Ampolletas.",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:43:33.518589+00:00"
+ },
+ {
+  "id": "5ec85679-9119-489b-88a3-4fa9a91c83ef",
+  "product_id": "14369881-ca07-4ba5-9313-5a262021bb2b",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/14369881-ca07-4ba5-9313-5a262021bb2b/1.jpg",
+  "alt_text": "Grascontrol L-Carnitina 20 Ampolletas.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:43:34.200782+00:00"
+ },
+ {
+  "id": "1d0cd045-e64a-4588-a00b-cba979967c83",
+  "product_id": "14369881-ca07-4ba5-9313-5a262021bb2b",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/14369881-ca07-4ba5-9313-5a262021bb2b/2.jpg",
+  "alt_text": "Grascontrol L-Carnitina 20 Ampolletas.",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:43:34.553247+00:00"
+ },
+ {
+  "id": "8cbab6cc-69f2-466c-b690-d198bdd9c2a3",
+  "product_id": "9e2c618e-1f6b-42c7-9fe9-b2bef5814437",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/9e2c618e-1f6b-42c7-9fe9-b2bef5814437/1.jpg",
+  "alt_text": "CHORIOMON 5000 UI Gonadotrofina Coriónica (HCG)",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:43:38.696285+00:00"
+ },
+ {
+  "id": "d0f22780-89e8-47ed-9410-2af7fa9fa217",
+  "product_id": "9e2c618e-1f6b-42c7-9fe9-b2bef5814437",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/9e2c618e-1f6b-42c7-9fe9-b2bef5814437/2.jpg",
+  "alt_text": "CHORIOMON 5000 UI Gonadotrofina Coriónica (HCG)",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:43:39.066705+00:00"
+ },
+ {
+  "id": "03f3487c-5c06-4ea3-b09f-a51933f5fb28",
+  "product_id": "71ecccc4-7cd9-455a-940c-dc8b3965f1b4",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/71ecccc4-7cd9-455a-940c-dc8b3965f1b4/1.jpg",
+  "alt_text": "Equi-Gan (Equipoise) Undeclinato de Boldenona 50ml/50mg",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:43:40.890686+00:00"
+ },
+ {
+  "id": "bf3ceb37-a9c5-44d4-9f36-4ff7e6ef9fcb",
+  "product_id": "71ecccc4-7cd9-455a-940c-dc8b3965f1b4",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/71ecccc4-7cd9-455a-940c-dc8b3965f1b4/2.jpg",
+  "alt_text": "Equi-Gan (Equipoise) Undeclinato de Boldenona 50ml/50mg",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:43:41.265046+00:00"
+ },
+ {
+  "id": "ab63f79b-6918-470c-9298-61c1ab016a81",
+  "product_id": "9aa3e2bd-4ef2-4564-9ea3-2a81479c3984",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/9aa3e2bd-4ef2-4564-9ea3-2a81479c3984/1.jpg",
+  "alt_text": "Masteron 10ml 100mg.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:43:41.849925+00:00"
+ },
+ {
+  "id": "95f7fc8b-3b96-4316-b72a-d8a1190855b8",
+  "product_id": "695e1b04-1d59-45f3-aa05-5c96e2668db0",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/695e1b04-1d59-45f3-aa05-5c96e2668db0/1.jpg",
+  "alt_text": "Sten - Prasterona, Propionato de Testosterona - Atlantis Pharma",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:43:44.407271+00:00"
+ },
+ {
+  "id": "875061ac-ccd9-4b98-8ffa-76b6a8d66421",
+  "product_id": "695e1b04-1d59-45f3-aa05-5c96e2668db0",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/695e1b04-1d59-45f3-aa05-5c96e2668db0/2.jpg",
+  "alt_text": "Sten - Prasterona, Propionato de Testosterona - Atlantis Pharma",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:43:44.785405+00:00"
+ },
+ {
+  "id": "ca11ed1b-b3d8-4b34-9644-b98dfc671c83",
+  "product_id": "a17eec40-f4d7-4ff6-822a-4f5040df3fe0",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/a17eec40-f4d7-4ff6-822a-4f5040df3fe0/1.jpg",
+  "alt_text": "The Mass Stack Foundation.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:43:35.152255+00:00"
+ },
+ {
+  "id": "4a19fb37-d48f-4d95-ad1c-3268997faec1",
+  "product_id": "d8fa22b1-90cc-49dd-832a-49912389c8ed",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/d8fa22b1-90cc-49dd-832a-49912389c8ed/1.jpg",
+  "alt_text": "Nitric Oxide Euphoric 50 srv - Potencia de Energia para entrenar a lo bestia. Euphoric",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:14.938814+00:00"
+ },
+ {
+  "id": "a60e8aca-604c-4f9f-a29b-b21800467a41",
+  "product_id": "d8fa22b1-90cc-49dd-832a-49912389c8ed",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/d8fa22b1-90cc-49dd-832a-49912389c8ed/2.jpg",
+  "alt_text": "Nitric Oxide Euphoric 50 srv - Potencia de Energia para entrenar a lo bestia. Euphoric",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:14.938814+00:00"
+ },
+ {
+  "id": "95278e97-3c73-4f51-8a7c-93d8434e8623",
+  "product_id": "740e96e7-7975-444b-a5d6-158cf535424a",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/740e96e7-7975-444b-a5d6-158cf535424a/1.jpg",
+  "alt_text": "Stack Pre y Post Entrenamiento Fuerza y Recuperacion",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:45:16.522521+00:00"
+ },
+ {
+  "id": "f7d4a640-43c1-42d4-872d-4be12451fd01",
+  "product_id": "b6f779bf-b91d-4693-a55d-8f99edcd4368",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/b6f779bf-b91d-4693-a55d-8f99edcd4368/1.jpg",
+  "alt_text": "The Fit Stack.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:45:17.302348+00:00"
+ },
+ {
+  "id": "2c14cd14-8667-4229-8cc3-4fb40f568678",
+  "product_id": "b6f779bf-b91d-4693-a55d-8f99edcd4368",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/b6f779bf-b91d-4693-a55d-8f99edcd4368/2.jpg",
+  "alt_text": "The Fit Stack.",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:45:17.646313+00:00"
+ },
+ {
+  "id": "f438f0dc-1570-4dd9-a73d-9810f2f22141",
+  "product_id": "d8427636-9833-41cd-b5aa-60f6cf0d1222",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/d8427636-9833-41cd-b5aa-60f6cf0d1222/1.jpg",
+  "alt_text": "Dermastabilon - Liposucción sin Cirugía",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:45:46.708363+00:00"
+ },
+ {
+  "id": "24330b39-aa56-405f-a105-bdf465afe29a",
+  "product_id": "d8427636-9833-41cd-b5aa-60f6cf0d1222",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/d8427636-9833-41cd-b5aa-60f6cf0d1222/2.jpg",
+  "alt_text": "Dermastabilon - Liposucción sin Cirugía",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:45:47.020034+00:00"
+ },
+ {
+  "id": "6e93fb85-4cd5-4ac7-bdf5-696a512c2907",
+  "product_id": "ad248c1d-bb7d-4af2-bb65-26d5f8eeaa18",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/ad248c1d-bb7d-4af2-bb65-26d5f8eeaa18/1.jpg",
+  "alt_text": "Oxynadrol 50 XT - Oximetolona 50 mg x 100 tabs. Nextreme Labs",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:45:47.919138+00:00"
+ },
+ {
+  "id": "53d85d66-734e-457d-9ae0-b383e1734329",
+  "product_id": "4b3531e3-d150-406d-82f1-6e87326f286e",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/4b3531e3-d150-406d-82f1-6e87326f286e/1.jpg",
+  "alt_text": "Coctel Reductivo. Reduce abdomen, piernas, papada, brazos. Mesofrance",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:01.432265+00:00"
+ },
+ {
+  "id": "050aabc0-6709-4cf3-aff9-cb50ab67c503",
+  "product_id": "72024e1d-89d6-4f59-92e0-48fcea1023f2",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/72024e1d-89d6-4f59-92e0-48fcea1023f2/1.jpg",
+  "alt_text": "Acido Hialuronico 5 viales de 10ml. ARMESSO",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:03.440384+00:00"
+ },
+ {
+  "id": "1dd193cb-2bc9-407f-afe4-7bbc258527cb",
+  "product_id": "ca97bc1a-d8d9-414c-bf20-61b8df4e6679",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/ca97bc1a-d8d9-414c-bf20-61b8df4e6679/1.jpg",
+  "alt_text": "DMAE Antiarrugas 1 Vial 10ml",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:04.032395+00:00"
+ },
+ {
+  "id": "fb0f10e8-c0e9-4107-9bd7-013569bc36d0",
+  "product_id": "f4f232b0-9a45-4f6c-8cff-3ff618e9029f",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/f4f232b0-9a45-4f6c-8cff-3ff618e9029f/1.jpg",
+  "alt_text": "Silicio Organico 10 amp. 5ml. Armesso",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:11.778359+00:00"
+ },
+ {
+  "id": "e60db538-978f-4b40-9bb1-55ebcb3a1724",
+  "product_id": "72075899-062c-4ccf-b5b0-f51c93ecdafb",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/72075899-062c-4ccf-b5b0-f51c93ecdafb/1.jpg",
+  "alt_text": "Lipotrofin y Metabolites - Mega Combo! SimilDiet",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:15.428159+00:00"
+ },
+ {
+  "id": "557ec93d-2c90-4859-aae8-6ce0697cea56",
+  "product_id": "1fd1f7ed-2f4b-43d5-98ea-b2a7f7e5f045",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/1fd1f7ed-2f4b-43d5-98ea-b2a7f7e5f045/1.jpg",
+  "alt_text": "SBS Control (Tratamiento Reductivo de 16 dias)",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:16.131894+00:00"
+ },
+ {
+  "id": "d88c5b27-dbd3-4f4c-8e14-e7393dbb310a",
+  "product_id": "546f9aaa-6bed-469f-992a-eb68c24a5caf",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/546f9aaa-6bed-469f-992a-eb68c24a5caf/1.jpg",
+  "alt_text": "Sib Svelt Tratamiento Reductivo 16 dias",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:17.033643+00:00"
+ },
+ {
+  "id": "e6019c6a-1497-4ac6-bdcf-57f548a23042",
+  "product_id": "546f9aaa-6bed-469f-992a-eb68c24a5caf",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/546f9aaa-6bed-469f-992a-eb68c24a5caf/2.jpg",
+  "alt_text": "Sib Svelt Tratamiento Reductivo 16 dias",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:46:17.499837+00:00"
+ },
+ {
+  "id": "f22ad356-b851-4765-a079-da2a74f1c336",
+  "product_id": "48b0277b-7757-49f0-8eca-02634bcef2d8",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/48b0277b-7757-49f0-8eca-02634bcef2d8/1.jpg",
+  "alt_text": "Extracto de Alcachofa al 2%. Drenante y Desintoxicante. Mesofrace",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:21.877804+00:00"
+ },
+ {
+  "id": "27bdb91d-2645-4f35-a6f0-d2f0066cb51c",
+  "product_id": "39eab63f-5d60-4716-8ec9-85a45f3e4daf",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/39eab63f-5d60-4716-8ec9-85a45f3e4daf/1.jpg",
+  "alt_text": "DMAE 3% - Reafirma y rejuvenece tu piel. Mesoestetic",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:25.181088+00:00"
+ },
+ {
+  "id": "72ce9357-0c56-4fa2-94a6-67a80bbedce5",
+  "product_id": "39eab63f-5d60-4716-8ec9-85a45f3e4daf",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/39eab63f-5d60-4716-8ec9-85a45f3e4daf/2.jpg",
+  "alt_text": "DMAE 3% - Reafirma y rejuvenece tu piel. Mesoestetic",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:46:25.513813+00:00"
+ },
+ {
+  "id": "1e05381c-1c28-4a60-ab58-ce06621a28b9",
+  "product_id": "44f467cc-e2cc-4857-a65d-ef28f1944fb9",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/44f467cc-e2cc-4857-a65d-ef28f1944fb9/1.jpg",
+  "alt_text": "Arimidext - Anastrozol 1 mg x 30 tabs. XT Labs Original",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:42.292303+00:00"
+ },
+ {
+  "id": "3528aeda-0ab6-4043-9295-e2aa53ff47ce",
+  "product_id": "92cf4b4e-baef-49b0-bca6-0d34f4f8b845",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/92cf4b4e-baef-49b0-bca6-0d34f4f8b845/1.jpg",
+  "alt_text": "Messomuscle - Regenera y Fortalece Masa Muscular. Armesso",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:43.809183+00:00"
+ },
+ {
+  "id": "656ff8de-734a-498c-b004-36966ec04430",
+  "product_id": "febf94d5-954e-4ab8-bc7a-8b95e1db6267",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/febf94d5-954e-4ab8-bc7a-8b95e1db6267/1.jpg",
+  "alt_text": "Kit de Aumento de Masa Muscular Principiante",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:45.385395+00:00"
+ },
+ {
+  "id": "2da20764-7606-4fc2-8421-06ce793d7a2c",
+  "product_id": "a0d7e667-6077-423c-9503-e957719bd168",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/a0d7e667-6077-423c-9503-e957719bd168/1.jpg",
+  "alt_text": "Sib Svelt (Tratamiento Reductivo de 1 mes)",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:46.900111+00:00"
+ },
+ {
+  "id": "24003a0f-1879-4c9e-95f1-8f6c24570742",
+  "product_id": "a0d7e667-6077-423c-9503-e957719bd168",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/a0d7e667-6077-423c-9503-e957719bd168/2.jpg",
+  "alt_text": "Sib Svelt (Tratamiento Reductivo de 1 mes)",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:46:47.320883+00:00"
+ },
+ {
+  "id": "49ea1379-6040-4283-b931-0a68220812fa",
+  "product_id": "10d358f9-1da1-42a5-b98b-51761bb201c4",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/10d358f9-1da1-42a5-b98b-51761bb201c4/1.jpg",
+  "alt_text": "SBS Coffee (Tratamiento Reductivo)",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:48.53562+00:00"
+ },
+ {
+  "id": "109b2f7a-53b7-4cdb-80f3-49093f453fe3",
+  "product_id": "87f23dab-ff20-4c28-aa1a-d8022d80cb15",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/87f23dab-ff20-4c28-aa1a-d8022d80cb15/1.jpg",
+  "alt_text": "SBS Forte (Tratamiento Reductivo)",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:49.730811+00:00"
+ },
+ {
+  "id": "9e71ceaf-e14e-4ac3-9c15-47e8d8164bdb",
+  "product_id": "7899d18e-ef48-4ae3-83ee-c0614bb852be",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/7899d18e-ef48-4ae3-83ee-c0614bb852be/1.jpg",
+  "alt_text": "SBS Sport (Tratamiento Reductivo para Personas que hacen Ejercicio)",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:50.291006+00:00"
+ },
+ {
+  "id": "33fed256-0e5f-4eb0-83a0-09eb2d103282",
+  "product_id": "17119cae-26ed-407c-8017-f77342157abb",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/17119cae-26ed-407c-8017-f77342157abb/1.jpg",
+  "alt_text": "IGF-I Growth Factor - I",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:51.901328+00:00"
+ },
+ {
+  "id": "d05da0f8-bc83-4beb-8009-347273f93481",
+  "product_id": "17119cae-26ed-407c-8017-f77342157abb",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/17119cae-26ed-407c-8017-f77342157abb/2.jpg",
+  "alt_text": "IGF-I Growth Factor - I",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:46:52.218981+00:00"
+ },
+ {
+  "id": "3fe3f40c-c369-437e-9381-cbf2e5d84c7c",
+  "product_id": "c37aa228-56dc-4ca9-a423-55476cb0d060",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/c37aa228-56dc-4ca9-a423-55476cb0d060/1.jpg",
+  "alt_text": "TRENABULL - Acetato de Trembolona 100 mg / 10 ml",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:52.780683+00:00"
+ },
+ {
+  "id": "49749283-6469-4f35-8cf6-31e2dc6dd982",
+  "product_id": "c37aa228-56dc-4ca9-a423-55476cb0d060",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/c37aa228-56dc-4ca9-a423-55476cb0d060/2.jpg",
+  "alt_text": "TRENABULL - Acetato de Trembolona 100 mg / 10 ml",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:46:53.096149+00:00"
+ },
+ {
+  "id": "782ebddd-7598-4092-827c-c2fcf1142c64",
+  "product_id": "14458618-04f1-43e1-b5b3-355ff607509e",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/14458618-04f1-43e1-b5b3-355ff607509e/1.jpg",
+  "alt_text": "SBS Ad-Hoc (Tratamiento Reductivo)",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:54.937297+00:00"
+ },
+ {
+  "id": "287eb10f-98ab-466e-bf99-2c880a84fef0",
+  "product_id": "1506ff7c-496c-45c3-af1d-8d802bc2f2f7",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/1506ff7c-496c-45c3-af1d-8d802bc2f2f7/1.jpg",
+  "alt_text": "Solución Fostatidilcolina - Liposucción sin Cirugía. 10 amp. Armesso",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:46:55.483203+00:00"
+ },
+ {
+  "id": "3427f510-69da-4a1e-bcd5-db755b389d2d",
+  "product_id": "d31ae45c-fec6-4f9f-948e-3748c379f496",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/d31ae45c-fec6-4f9f-948e-3748c379f496/1.jpg",
+  "alt_text": "Bcaa Pro 5000 - Aminoacidos de cadena ramificada 690gr. San-Nutrition",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:47:05.405408+00:00"
+ },
+ {
+  "id": "d01986ec-d8f5-4406-b989-c36eaa64e3ca",
+  "product_id": "d31ae45c-fec6-4f9f-948e-3748c379f496",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/d31ae45c-fec6-4f9f-948e-3748c379f496/2.jpg",
+  "alt_text": "Bcaa Pro 5000 - Aminoacidos de cadena ramificada 690gr. San-Nutrition",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:47:05.826271+00:00"
+ },
+ {
+  "id": "15c751d9-2987-4c22-a93a-9135f79a26d4",
+  "product_id": "0c291b5c-b3f5-4066-a86f-34dcd3cc8f5e",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/0c291b5c-b3f5-4066-a86f-34dcd3cc8f5e/1.jpg",
+  "alt_text": "Hydro Pancakes - Harina para preparar Hotcakes y Wafles. Advance Nutrition",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:16.036607+00:00"
+ },
+ {
+  "id": "01609b8e-b99e-4c58-9880-952f20034904",
+  "product_id": "0c291b5c-b3f5-4066-a86f-34dcd3cc8f5e",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/0c291b5c-b3f5-4066-a86f-34dcd3cc8f5e/2.jpg",
+  "alt_text": "Hydro Pancakes - Harina para preparar Hotcakes y Wafles. Advance Nutrition",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:16.036607+00:00"
+ },
+ {
+  "id": "923558d3-43a7-4861-a5e3-a70b0d930fa6",
+  "product_id": "efd2c7ea-c954-4eb0-bbf7-cb4436be2b63",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/efd2c7ea-c954-4eb0-bbf7-cb4436be2b63/1.jpg",
+  "alt_text": "Acido Hialuronico - 1 Vial de 10ml. Armesso",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:47:13.274679+00:00"
+ },
+ {
+  "id": "b7e98b1d-eba0-4118-acd7-c5626cd52755",
+  "product_id": "92ef7d03-213c-43b4-bfc5-d19f2f7d4267",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/92ef7d03-213c-43b4-bfc5-d19f2f7d4267/1.jpg",
+  "alt_text": "DMAE Antiarrugas Caja con 5 viales de 10ml",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:47:13.932439+00:00"
+ },
+ {
+  "id": "cfa0b7de-71e5-4891-9bb1-fd8cbb88d814",
+  "product_id": "5a6f78ba-3824-4c11-8977-46eee04b2379",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/5a6f78ba-3824-4c11-8977-46eee04b2379/1.jpg",
+  "alt_text": "TADALAPLEX - Tadalafil / Cialis - 20 mg / 8 tabs",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:47:14.786981+00:00"
+ },
+ {
+  "id": "7a1ef06f-60f2-47da-bdc5-d54a8a65b6fe",
+  "product_id": "0ec9bc3b-18cd-4d10-8abd-3bf7b23ba89f",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/0ec9bc3b-18cd-4d10-8abd-3bf7b23ba89f/1.jpg",
+  "alt_text": "Coffe Svelt - Tratamiento Reductivo con Cafeína para 16 días",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:47:15.404876+00:00"
+ },
+ {
+  "id": "6074aedd-efca-445e-9a3b-8a396e52305b",
+  "product_id": "172c8d11-a3f3-4448-ad76-e0760f2d67d6",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/172c8d11-a3f3-4448-ad76-e0760f2d67d6/1.jpg",
+  "alt_text": "Coctel Ultrareductivo - Antiobesidad - Reduce abdomen, piernas, papada, brazos. Mesofrance",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:47:16.068491+00:00"
+ },
+ {
+  "id": "f3f64616-d767-47a2-970f-5518d19a6512",
+  "product_id": "d4aeeb2b-9ca2-44e3-9c27-5250e65a917a",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/d4aeeb2b-9ca2-44e3-9c27-5250e65a917a/1.jpg",
+  "alt_text": "ViagreX - Sildenafil 100 mg x 4 tabletas. XT Labs Original",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:47:18.336595+00:00"
+ },
+ {
+  "id": "55e8fdd6-3a7b-46fc-a5b1-49e3c07bfc87",
+  "product_id": "13d595de-00c2-4008-bf64-12ed82fdfeb7",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/13d595de-00c2-4008-bf64-12ed82fdfeb7/1.jpg",
+  "alt_text": "Súper ViagreX - Sildenafil 100 mg + Dapoxetina 60 mg x 4 tabletas. XT Labs Original",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:47:19.519241+00:00"
+ },
+ {
+  "id": "b3174276-4fab-48a2-bbaf-a08d33687021",
+  "product_id": "13d595de-00c2-4008-bf64-12ed82fdfeb7",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/13d595de-00c2-4008-bf64-12ed82fdfeb7/2.jpg",
+  "alt_text": "Súper ViagreX - Sildenafil 100 mg + Dapoxetina 60 mg x 4 tabletas. XT Labs Original",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:47:19.960405+00:00"
+ },
+ {
+  "id": "e5414d15-1cf4-46cd-b7e6-56abcd2242ec",
+  "product_id": "99140178-ed23-41f1-9bc9-798d5bfe4ae1",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/99140178-ed23-41f1-9bc9-798d5bfe4ae1/1.jpg",
+  "alt_text": "Acido Hialuronico 20 amp 5ml. ARMESSO",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:01.465809+00:00"
+ },
+ {
+  "id": "f0294614-8fa9-49c0-9d70-e08378bc6d05",
+  "product_id": "04fb15cf-f988-4bf0-86f0-94e5b3336667",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/04fb15cf-f988-4bf0-86f0-94e5b3336667/1.jpg",
+  "alt_text": "Extracto de Centella Asiatica 10 amp. 5ml. Armesso",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:02.271437+00:00"
+ },
+ {
+  "id": "e7ac1cf9-b35b-4af2-9107-86d530228225",
+  "product_id": "1ed2ffdb-00fb-433d-bc4c-eb1b29e25199",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/1ed2ffdb-00fb-433d-bc4c-eb1b29e25199/1.jpg",
+  "alt_text": "Sistema Antiedad D.M.A.E. 10 amp. 5ml. Armesso",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:03.629071+00:00"
+ },
+ {
+  "id": "6d6793ad-77de-4691-b399-e4e43adb1e70",
+  "product_id": "e2990705-1b78-43de-8d8a-8b1b4fb07964",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/e2990705-1b78-43de-8d8a-8b1b4fb07964/1.jpg",
+  "alt_text": "Solucion Anticelulitica. Armesso",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:04.212362+00:00"
+ },
+ {
+  "id": "c1a61bdc-0526-49df-9ad7-7381da7aa33d",
+  "product_id": "47c0417a-0bdd-4b8d-8ac5-a93670b8f5da",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/47c0417a-0bdd-4b8d-8ac5-a93670b8f5da/1.jpg",
+  "alt_text": "Acido Hialuronico 10 amp 5ml. Armesso",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:05.096035+00:00"
+ },
+ {
+  "id": "8605ac33-95a0-407a-874f-e86162186776",
+  "product_id": "72c99218-c49c-43dd-84d5-20d4515fba84",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/72c99218-c49c-43dd-84d5-20d4515fba84/1.jpg",
+  "alt_text": "Acido Hialuronico 30 amp 5ml. Armesso",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:05.72045+00:00"
+ },
+ {
+  "id": "12f7c7eb-9178-44d6-a292-5602b20951da",
+  "product_id": "85621ca7-ae3b-44a8-9cff-ed6e7c85edb8",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/85621ca7-ae3b-44a8-9cff-ed6e7c85edb8/1.jpg",
+  "alt_text": "Cafeina 20% 10 amp 2ml. Mesoestetic",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:13.594501+00:00"
+ },
+ {
+  "id": "f1ff45f0-c931-4d27-ba9e-18b89022b843",
+  "product_id": "65003cca-e513-4a69-828a-f3e64b3e88ce",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/65003cca-e513-4a69-828a-f3e64b3e88ce/1.jpg",
+  "alt_text": "Glúteox - Aumentador, Reafirmante y Tonificante de Glúteos",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:14.254396+00:00"
+ },
+ {
+  "id": "72f05de7-581b-48c7-8900-f4c5e3cf7c3a",
+  "product_id": "4b521ede-a6bc-4873-897b-1465da9f0b0b",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/4b521ede-a6bc-4873-897b-1465da9f0b0b/1.jpg",
+  "alt_text": "Musclebig Reafirmante favorece la contracción y ganancia muscular. Mesofrance",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:14.950349+00:00"
+ },
+ {
+  "id": "c65bbb99-f08f-423e-8bdd-0e2613285e85",
+  "product_id": "0c7fe9d1-240a-4d63-be18-ffd26269cb7a",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/0c7fe9d1-240a-4d63-be18-ffd26269cb7a/1.jpg",
+  "alt_text": "Glicerina Cromada 10 amp. 5ml. Mesoestetic",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:15.608971+00:00"
+ },
+ {
+  "id": "57fa56e6-3f94-483f-a874-8ed063ec01c1",
+  "product_id": "88eab041-1fdf-43ca-9b04-905cc2af371c",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/88eab041-1fdf-43ca-9b04-905cc2af371c/1.jpg",
+  "alt_text": "Dermaheal HL - Tratamiento capilar profesional para uso en casa.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:16.189055+00:00"
+ },
+ {
+  "id": "31fd163f-b563-418d-9182-5e25c49ce914",
+  "product_id": "1ed6cfe2-0e30-4cdb-b738-45d00a3ae537",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/1ed6cfe2-0e30-4cdb-b738-45d00a3ae537/1.jpg",
+  "alt_text": "NCTC 109 - 1 Vial 5ml. Mesoestetic",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:16.78329+00:00"
+ },
+ {
+  "id": "3063f6d6-5684-452f-9356-d33ceadccd82",
+  "product_id": "de0e3b52-ee38-4219-a444-cda6fda0ff48",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/de0e3b52-ee38-4219-a444-cda6fda0ff48/1.jpg",
+  "alt_text": "Perfect Carb Up - fórmula concentrada de alta calidad de carbohidratos. Natures Best",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:16.865899+00:00"
+ },
+ {
+  "id": "148101a1-4d73-4e11-8d45-9fc7d77580f4",
+  "product_id": "de0e3b52-ee38-4219-a444-cda6fda0ff48",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/de0e3b52-ee38-4219-a444-cda6fda0ff48/2.jpg",
+  "alt_text": "Perfect Carb Up - fórmula concentrada de alta calidad de carbohidratos. Natures Best",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:16.865899+00:00"
+ },
+ {
+  "id": "e2300020-8a60-47dd-9247-73fbc36ec379",
+  "product_id": "bafeb7ce-4a4e-4cad-bc2e-d4f5bb120b15",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/bafeb7ce-4a4e-4cad-bc2e-d4f5bb120b15/1.jpg",
+  "alt_text": "Oxy Strong 75 - Oxymetolona 75mg 100 Tabs. Strong Power Labs",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:22.628775+00:00"
+ },
+ {
+  "id": "2adfe8ae-c3c8-483d-a59a-8eeb8136f44c",
+  "product_id": "22ef2c4f-03fa-46ee-af2e-8a6d3b6acd9b",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/22ef2c4f-03fa-46ee-af2e-8a6d3b6acd9b/1.jpg",
+  "alt_text": "EZ TAN Natural Broncer & Accelerator 60 Caps. PBI",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:17.154723+00:00"
+ },
+ {
+  "id": "171e25bb-d96f-4c42-a282-731834cf6f0d",
+  "product_id": "71a311df-4de3-4561-8b6a-ecda600cf3b3",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/71a311df-4de3-4561-8b6a-ecda600cf3b3/1.jpg",
+  "alt_text": "Stage Finish 2 Oz. Instant Dark Bronzing PBI",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:17.433862+00:00"
+ },
+ {
+  "id": "af7fc4ad-6ab5-4c77-b53e-60a538e00721",
+  "product_id": "55851146-0e76-4391-8b88-5da92f6fc417",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/55851146-0e76-4391-8b88-5da92f6fc417/1.jpg",
+  "alt_text": "Phosphatidylcholine 10 viales x 5 ml - Liposucción sin bisturí. Destruye la Grasa!",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:48:30.341517+00:00"
+ },
+ {
+  "id": "3d2cc855-c3fd-42ae-bfd2-98d67440965f",
+  "product_id": "bc9c4e4e-a0da-46dd-97b5-72600a379f8b",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/bc9c4e4e-a0da-46dd-97b5-72600a379f8b/1.jpg",
+  "alt_text": "Lipoplus Venofresh 0.5% - Tratamiento para cicatrices y varices. Mesoestetic",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:50:34.35965+00:00"
+ },
+ {
+  "id": "f4a57742-81ca-4f96-b195-0669a7d6efe7",
+  "product_id": "bc9c4e4e-a0da-46dd-97b5-72600a379f8b",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/bc9c4e4e-a0da-46dd-97b5-72600a379f8b/2.jpg",
+  "alt_text": "Lipoplus Venofresh 0.5% - Tratamiento para cicatrices y varices. Mesoestetic",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:50:34.700654+00:00"
+ },
+ {
+  "id": "3414d765-b0c8-45fe-8a95-056d3d9cd3b0",
+  "product_id": "ffed09e5-226b-4ada-82f8-44d522813dc8",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/ffed09e5-226b-4ada-82f8-44d522813dc8/1.jpg",
+  "alt_text": "Lipoplus Venofresh 2% - Tratamiento para cicatrices y varices. Mesoestetic",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:50:35.323967+00:00"
+ },
+ {
+  "id": "79e7ca0f-8dde-40be-8ddb-646038efb8f4",
+  "product_id": "60546645-73cd-4c70-9818-80d530654786",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/60546645-73cd-4c70-9818-80d530654786/1.jpg",
+  "alt_text": "Polipéptidos Solubles PROVIT - Mejora tu salud a nivel celular. Euroliv",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:50:36.555338+00:00"
+ },
+ {
+  "id": "9c9a6c29-ab1e-48e3-a53d-9bf55d490e3d",
+  "product_id": "45591146-7faf-44a7-a5d1-33e7f8f6f04a",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/45591146-7faf-44a7-a5d1-33e7f8f6f04a/1.jpg",
+  "alt_text": "Lipo Enzimas. Elimina grasa, mejhora digestión, aumenta energía. Mesofrance",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:50:41.327858+00:00"
+ },
+ {
+  "id": "e15b4f12-a8a1-4a6c-ab66-f8036dadbc55",
+  "product_id": "c88f5fb2-cd31-4e50-a88e-5d418d7ce4b0",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/c88f5fb2-cd31-4e50-a88e-5d418d7ce4b0/1.jpg",
+  "alt_text": "Dermamelan R Linea Despigmentante. Mesoestetic",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:50:43.857856+00:00"
+ },
+ {
+  "id": "6de4a778-83c3-4704-b6a2-cb8924c8461d",
+  "product_id": "c88f5fb2-cd31-4e50-a88e-5d418d7ce4b0",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/c88f5fb2-cd31-4e50-a88e-5d418d7ce4b0/2.jpg",
+  "alt_text": "Dermamelan R Linea Despigmentante. Mesoestetic",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:50:44.2447+00:00"
+ },
+ {
+  "id": "5b011b44-c71b-4911-ab9d-1f8603e2fde8",
+  "product_id": "123deb64-1744-4750-9ee2-853277fde4a4",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/123deb64-1744-4750-9ee2-853277fde4a4/1.jpg",
+  "alt_text": "Dermamelan Home Pack Linea Despigmentante. Mesoestetic",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:50:44.886531+00:00"
+ },
+ {
+  "id": "b764e1ea-1417-416c-b0a4-62751e8d83b0",
+  "product_id": "123deb64-1744-4750-9ee2-853277fde4a4",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/123deb64-1744-4750-9ee2-853277fde4a4/2.jpg",
+  "alt_text": "Dermamelan Home Pack Linea Despigmentante. Mesoestetic",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:50:45.21095+00:00"
+ },
+ {
+  "id": "b0a11027-3f88-4457-bf5c-b372a7d8838f",
+  "product_id": "1273e15f-d986-49aa-9ea0-3820e1998846",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/1273e15f-d986-49aa-9ea0-3820e1998846/1.jpg",
+  "alt_text": "Melanogel Touch. Linea Despigmentante. Mesoestetic",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:50:45.813953+00:00"
+ },
+ {
+  "id": "fbeaef2e-d39d-478f-99f4-db423511a6ed",
+  "product_id": "e00cdbac-3d63-414d-98fe-672cdc22d181",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/e00cdbac-3d63-414d-98fe-672cdc22d181/1.jpg",
+  "alt_text": "Venofresh Crema 200ml. Mesoestetic",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:50:50.450898+00:00"
+ },
+ {
+  "id": "79e548a3-d511-4158-85b1-b1dc5bbd333c",
+  "product_id": "0c26e304-7013-4481-94ae-6667d8818862",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/0c26e304-7013-4481-94ae-6667d8818862/1.jpg",
+  "alt_text": "Solución Liporeductora 10 amp - L-Carnitina + Cafeína + Silicio Orgánico",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:50:55.651898+00:00"
+ },
+ {
+  "id": "6d0fb111-a646-4566-baee-8a715bcec282",
+  "product_id": "70a4de93-2e9b-4736-a685-ae84afbd5b77",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/70a4de93-2e9b-4736-a685-ae84afbd5b77/1.jpg",
+  "alt_text": "Mesoestabyl - Fosfatidilcolina Reductor de Grasa. Mesofance",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:50:58.045574+00:00"
+ },
+ {
+  "id": "8bb28e69-c8cc-4fea-9ee0-a531fcf097fa",
+  "product_id": "77bd96ed-f5aa-4a49-aa52-8f29bc7a46e3",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/77bd96ed-f5aa-4a49-aa52-8f29bc7a46e3/1.jpg",
+  "alt_text": "Coctel Redugrass - Triac + Fostatidilcolina + Alcachofa. Mesofrance",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:51:00.570798+00:00"
+ },
+ {
+  "id": "7bc2de76-4158-4a6a-978e-9e12b8c9ea6a",
+  "product_id": "5f2c5207-142c-48ae-98db-31fb413c1bf9",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/5f2c5207-142c-48ae-98db-31fb413c1bf9/1.jpg",
+  "alt_text": "Glúteo Max - Crecimiento muscular y volumen del glúteo. Mesofrance",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:51:01.263+00:00"
+ },
+ {
+  "id": "a74bb0f7-8352-4b6b-a219-266d8e7b619e",
+  "product_id": "414faafd-c549-429d-b961-f848c94c1a2d",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/414faafd-c549-429d-b961-f848c94c1a2d/1.jpg",
+  "alt_text": "energy C - Tratamiento Profesional Anti-edad. Mesoestetic.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:51:03.070177+00:00"
+ },
+ {
+  "id": "cbcb8ba2-c4d9-4653-a6ea-62c5d00a42e6",
+  "product_id": "414faafd-c549-429d-b961-f848c94c1a2d",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/414faafd-c549-429d-b961-f848c94c1a2d/2.jpg",
+  "alt_text": "energy C - Tratamiento Profesional Anti-edad. Mesoestetic.",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:51:03.48202+00:00"
+ },
+ {
+  "id": "820c9304-a21b-4232-b3b5-9e8603e7afbb",
+  "product_id": "e06d1fe2-f8c9-4465-8335-fa22780db21c",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/e06d1fe2-f8c9-4465-8335-fa22780db21c/1.jpg",
+  "alt_text": "Cell Therapy Anti-Age - Vacuna AntiEdad",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:51:09.33821+00:00"
+ },
+ {
+  "id": "da7cd51d-dbf1-4654-b8b9-7178556ceb52",
+  "product_id": "477ccb64-46d3-44cb-823b-bee90366214b",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/477ccb64-46d3-44cb-823b-bee90366214b/1.jpg",
+  "alt_text": "Omega-3 270 caps Grasas Esenciales Betancourt Nutrition",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:17.739375+00:00"
+ },
+ {
+  "id": "2fb6187e-d2a3-4e69-8b67-b8017af37a1f",
+  "product_id": "477ccb64-46d3-44cb-823b-bee90366214b",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/477ccb64-46d3-44cb-823b-bee90366214b/2.jpg",
+  "alt_text": "Omega-3 270 caps Grasas Esenciales Betancourt Nutrition",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:17.739375+00:00"
+ },
+ {
+  "id": "73eb0312-af76-481f-8dd4-f2666137daae",
+  "product_id": "8138ef7b-2f5a-47fe-8dcf-6f583bd89d0e",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/8138ef7b-2f5a-47fe-8dcf-6f583bd89d0e/1.jpg",
+  "alt_text": "LeanBody Mass 60 - El más alto en contenido proteico del mercado sin lactosa. Labrada",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:18.371588+00:00"
+ },
+ {
+  "id": "458d89d3-83ad-4851-8bcd-cf803e8e9470",
+  "product_id": "17f04f90-e8d5-4568-8d2d-9493a761ae9c",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/17f04f90-e8d5-4568-8d2d-9493a761ae9c/1.jpg",
+  "alt_text": "Power Carb - Aumenta, mejora la absorción de nutrientes y la función muscular. Labrada",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:18.696011+00:00"
+ },
+ {
+  "id": "3db3bcc0-3b7d-4d5f-ae9e-343638991f03",
+  "product_id": "16da91bc-4bcb-4fed-98f6-72f6fb9a4818",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/16da91bc-4bcb-4fed-98f6-72f6fb9a4818/1.jpg",
+  "alt_text": "Aminos 320 Tablets - mezcla específica de aminoácidos. Betancourt Nutrition",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:18.985348+00:00"
+ },
+ {
+  "id": "214bd80a-ced7-4f7d-97c2-9951ff4e006b",
+  "product_id": "16da91bc-4bcb-4fed-98f6-72f6fb9a4818",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/16da91bc-4bcb-4fed-98f6-72f6fb9a4818/2.jpg",
+  "alt_text": "Aminos 320 Tablets - mezcla específica de aminoácidos. Betancourt Nutrition",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:18.985348+00:00"
+ },
+ {
+  "id": "959395c7-5fc3-4b1a-88fe-944d58689312",
+  "product_id": "a1c6906e-5116-4341-8e00-866c3055146e",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/a1c6906e-5116-4341-8e00-866c3055146e/1.jpg",
+  "alt_text": "Meltdown Z14 120 Caps - Quema grasa por 8 horas. VPX",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:19.288616+00:00"
+ },
+ {
+  "id": "0caa751d-f25d-42e9-9b34-a82386aff753",
+  "product_id": "7a3a4283-c900-48a2-8718-b8be28824410",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/7a3a4283-c900-48a2-8718-b8be28824410/1.jpg",
+  "alt_text": "Shatter Ripped - Pre-workout que te da fuerza, aumento muscular y quemagrasa.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:19.604781+00:00"
+ },
+ {
+  "id": "eb81dda7-18d4-4b02-89ba-b3bd311c3056",
+  "product_id": "2e7394c2-9509-4ab0-9a3c-63ef6e9276eb",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/2e7394c2-9509-4ab0-9a3c-63ef6e9276eb/1.jpg",
+  "alt_text": "Charge X 120 caps Supresor de apetito, quemador y mas energia.Labrada",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:19.919424+00:00"
+ },
+ {
+  "id": "e8a3e7f4-a9fa-4c27-a461-d037aa9d2ac1",
+  "product_id": "ce19c996-45fd-4e52-9f6e-e23bb2c0441b",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/ce19c996-45fd-4e52-9f6e-e23bb2c0441b/1.jpg",
+  "alt_text": "LeanBody Fat Burner 60 Caps - Poderosisimo Quema grasa y supresor de apetito. Labrada",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:20.214222+00:00"
+ },
+ {
+  "id": "fcb48c33-db87-43e6-8541-499dc79d7fe9",
+  "product_id": "e974f7ca-8a68-437f-95c4-78eb2281f102",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/e974f7ca-8a68-437f-95c4-78eb2281f102/1.jpg",
+  "alt_text": "Kre-Alkalyn - La Creatina mas poderosa en capsula. Labrada",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:20.519844+00:00"
+ },
+ {
+  "id": "e4265c34-9d55-4176-83b5-407317708175",
+  "product_id": "e974f7ca-8a68-437f-95c4-78eb2281f102",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/e974f7ca-8a68-437f-95c4-78eb2281f102/2.jpg",
+  "alt_text": "Kre-Alkalyn - La Creatina mas poderosa en capsula. Labrada",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:20.519844+00:00"
+ },
+ {
+  "id": "a1d4558e-2465-4aad-8e5d-6cb97b9b9cee",
+  "product_id": "a2c34f8a-5858-476a-8066-e025c82d07f5",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/a2c34f8a-5858-476a-8066-e025c82d07f5/1.jpg",
+  "alt_text": "Kit de Entrenamiento Mass.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:52:24.624748+00:00"
+ },
+ {
+  "id": "aa29426c-9fb7-4602-a9d7-c2570eb95aaa",
+  "product_id": "c2a3ebbb-8026-4b9e-b491-a2c7edc0538c",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/c2a3ebbb-8026-4b9e-b491-a2c7edc0538c/1.jpg",
+  "alt_text": "L-Carnitine Liquid - Elimina la grasa y mejora el rendimiento fisico. Betancourt Nutrition",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:20.841059+00:00"
+ },
+ {
+  "id": "3075d8ac-9c16-40ff-a264-b87bd2b195ad",
+  "product_id": "c2a3ebbb-8026-4b9e-b491-a2c7edc0538c",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/c2a3ebbb-8026-4b9e-b491-a2c7edc0538c/2.jpg",
+  "alt_text": "L-Carnitine Liquid - Elimina la grasa y mejora el rendimiento fisico. Betancourt Nutrition",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:20.841059+00:00"
+ },
+ {
+  "id": "1c6d6438-c1bd-4d69-8fd8-27c382eb1a54",
+  "product_id": "3018ec21-9586-4683-9689-8d612c357b3a",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/3018ec21-9586-4683-9689-8d612c357b3a/1.jpg",
+  "alt_text": "Creatina 1000 Advance - 200 Servicios de Creatina Pura. Advance Nutrition",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:21.123923+00:00"
+ },
+ {
+  "id": "537b441c-ddf8-452e-8bd6-9a68994cf8b6",
+  "product_id": "28ed5988-b204-4c82-a8c5-55743fb92ded",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/28ed5988-b204-4c82-a8c5-55743fb92ded/1.jpg",
+  "alt_text": "SAMyr ® 40 tabs Ademetionina 500 mg - Tratamiento hepático.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:53:01.155652+00:00"
+ },
+ {
+  "id": "c6d3da52-819a-44de-9d81-cb9542bc377f",
+  "product_id": "c51b905f-34e6-4825-8034-27b8e2da4cc1",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/c51b905f-34e6-4825-8034-27b8e2da4cc1/1.jpg",
+  "alt_text": "L-Carnitine L-Tartrato 60 Caps. Betancourt Nutrition",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:21.45017+00:00"
+ },
+ {
+  "id": "8562ede7-7a65-47ee-96c1-b07a6547d1fc",
+  "product_id": "c51b905f-34e6-4825-8034-27b8e2da4cc1",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/c51b905f-34e6-4825-8034-27b8e2da4cc1/2.jpg",
+  "alt_text": "L-Carnitine L-Tartrato 60 Caps. Betancourt Nutrition",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:21.45017+00:00"
+ },
+ {
+  "id": "7a1c55c9-d087-4b64-85c9-eca49cb21991",
+  "product_id": "eeec7c4d-c464-4ae5-95fc-274a47ebe60f",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/eeec7c4d-c464-4ae5-95fc-274a47ebe60f/1.jpg",
+  "alt_text": "Echinacea Root 400mg 60 Capsulas. Betancourt Essentials",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:21.749035+00:00"
+ },
+ {
+  "id": "d1508a87-faad-4a93-9112-5238bbb57e8f",
+  "product_id": "f2a06bd6-98ac-4dcd-994a-d56735ff99cd",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/f2a06bd6-98ac-4dcd-994a-d56735ff99cd/1.jpg",
+  "alt_text": "Perfect Gainer 3000 - Ganador de Peso Extremo. Natures Best",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:22.058669+00:00"
+ },
+ {
+  "id": "c0e6593d-ba7c-478e-a425-c40926d13808",
+  "product_id": "4ca5076d-898f-4916-9ecc-7bb2b3511239",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/4ca5076d-898f-4916-9ecc-7bb2b3511239/1.jpg",
+  "alt_text": "Joe Flacco`s Training Stack.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:53:14.824626+00:00"
+ },
+ {
+  "id": "23a52345-22ae-458e-be7c-c3ab52983b87",
+  "product_id": "4ca5076d-898f-4916-9ecc-7bb2b3511239",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/4ca5076d-898f-4916-9ecc-7bb2b3511239/2.jpg",
+  "alt_text": "Joe Flacco`s Training Stack.",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:53:15.224319+00:00"
+ },
+ {
+  "id": "bee532a0-3f5a-40ad-bcf4-fe0018f6bec2",
+  "product_id": "ea0706bc-ff65-45e9-9d72-741bc6e6f962",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/ea0706bc-ff65-45e9-9d72-741bc6e6f962/1.jpg",
+  "alt_text": "Crossfit-Pack Suplementos Iniciales",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:53:18.144188+00:00"
+ },
+ {
+  "id": "b43aa4b6-f30a-49bd-aed1-e85b6a74d533",
+  "product_id": "ea0706bc-ff65-45e9-9d72-741bc6e6f962",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/ea0706bc-ff65-45e9-9d72-741bc6e6f962/2.jpg",
+  "alt_text": "Crossfit-Pack Suplementos Iniciales",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:53:18.592849+00:00"
+ },
+ {
+  "id": "43bae9fa-aa98-4466-982b-0582473e35a2",
+  "product_id": "feedd521-85bf-4e99-aefe-2b1fc696a546",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/feedd521-85bf-4e99-aefe-2b1fc696a546/1.jpg",
+  "alt_text": "CrossFit-Pack Suplementos Masa - Fuerza Xtreme",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:53:19.405539+00:00"
+ },
+ {
+  "id": "082a5144-fdda-466b-84ed-f958a33ca742",
+  "product_id": "feedd521-85bf-4e99-aefe-2b1fc696a546",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/feedd521-85bf-4e99-aefe-2b1fc696a546/2.jpg",
+  "alt_text": "CrossFit-Pack Suplementos Masa - Fuerza Xtreme",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:53:19.816723+00:00"
+ },
+ {
+  "id": "77a37288-fd5f-411e-b7af-74f2f42307f7",
+  "product_id": "a1a35d74-395b-4ded-a507-02cc1d592109",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/a1a35d74-395b-4ded-a507-02cc1d592109/1.jpg",
+  "alt_text": "Crossfit-Pack Fitness Quema grasa Fuerza y Definición Muscular",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:53:20.631138+00:00"
+ },
+ {
+  "id": "b248db66-7f8a-4f6e-acf9-c99a922d2ded",
+  "product_id": "a1a35d74-395b-4ded-a507-02cc1d592109",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/a1a35d74-395b-4ded-a507-02cc1d592109/2.jpg",
+  "alt_text": "Crossfit-Pack Fitness Quema grasa Fuerza y Definición Muscular",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:53:21.015432+00:00"
+ },
+ {
+  "id": "f73f6c3e-3e1d-4ea1-a6e8-bb24eb4ee761",
+  "product_id": "1755a173-b919-4af9-b9eb-9f9b6b0af75d",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/1755a173-b919-4af9-b9eb-9f9b6b0af75d/1.jpg",
+  "alt_text": "Myofusion Probiotic 10 Lbs - 24gr. de Proteina. Gaspari Nutrition",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-13T19:44:18.404256+00:00"
+ },
+ {
+  "id": "b4647358-fb75-4993-972c-950a2726ef99",
+  "product_id": "99a6c99f-a001-4b08-9a94-917bef90cfd7",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/99a6c99f-a001-4b08-9a94-917bef90cfd7/1.jpg",
+  "alt_text": "CLA Elite - reduce la grasa e incrementa el tono muscular. Betancourt Nutrition",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:22.352838+00:00"
+ },
+ {
+  "id": "41cb74f2-7472-4462-8857-7ec8660b137d",
+  "product_id": "99a6c99f-a001-4b08-9a94-917bef90cfd7",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/99a6c99f-a001-4b08-9a94-917bef90cfd7/2.jpg",
+  "alt_text": "CLA Elite - reduce la grasa e incrementa el tono muscular. Betancourt Nutrition",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:22.352838+00:00"
+ },
+ {
+  "id": "d5fa917b-52a0-4266-99d8-835fafa4c343",
+  "product_id": "63e9e444-4f29-4262-8ec1-c5ec183ec672",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/63e9e444-4f29-4262-8ec1-c5ec183ec672/1.jpg",
+  "alt_text": "Elixir Antiedad - Renueva tu rostro con este super producto! Mesofrance",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:53:56.760338+00:00"
+ },
+ {
+  "id": "7126c833-2b21-4086-b550-a97b1ec267ca",
+  "product_id": "dd9d9e32-8b9d-44d2-834c-64e3ac62fb75",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/dd9d9e32-8b9d-44d2-834c-64e3ac62fb75/1.jpg",
+  "alt_text": "Stack Grande y Rayado.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:54:04.179553+00:00"
+ },
+ {
+  "id": "aa348d7b-6249-4fce-97d3-3001bb36f24e",
+  "product_id": "7f380057-baa8-4aee-b7f8-e13e8d3b45a0",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/7f380057-baa8-4aee-b7f8-e13e8d3b45a0/1.jpg",
+  "alt_text": "Stack Construcción de Masa Muscular Magra.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:54:04.773189+00:00"
+ },
+ {
+  "id": "3bced454-5a88-45f4-93cd-6df2576fd240",
+  "product_id": "1c6390c1-1fa5-4ea3-9627-0fbade67a165",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/1c6390c1-1fa5-4ea3-9627-0fbade67a165/1.jpg",
+  "alt_text": "Night Time Stack - Crece mientras duermes.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:54:07.345169+00:00"
+ },
+ {
+  "id": "9efe640b-6577-4669-8d24-3039af194dd0",
+  "product_id": "1c6390c1-1fa5-4ea3-9627-0fbade67a165",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/1c6390c1-1fa5-4ea3-9627-0fbade67a165/2.jpg",
+  "alt_text": "Night Time Stack - Crece mientras duermes.",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:54:07.689099+00:00"
+ },
+ {
+  "id": "e89782b6-37c4-418c-b1ca-a845c7f2d829",
+  "product_id": "57347fb9-300b-425f-ac11-d61dbb5e95b4",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/57347fb9-300b-425f-ac11-d61dbb5e95b4/1.jpg",
+  "alt_text": "TestoBooster - Pre-entrenamiento Genera un intenso enfoque mental y energía. Euphoric",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:22.644377+00:00"
+ },
+ {
+  "id": "fa1978b8-3a5d-47ec-9927-120143de6108",
+  "product_id": "c67f6bd0-3112-4848-ab90-e9250f2e9634",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/c67f6bd0-3112-4848-ab90-e9250f2e9634/1.jpg",
+  "alt_text": "Stack de Tamaño Muscular",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:55:38.404483+00:00"
+ },
+ {
+  "id": "ac255e90-e0b4-4f3b-bde4-f9b924f71144",
+  "product_id": "c67f6bd0-3112-4848-ab90-e9250f2e9634",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/c67f6bd0-3112-4848-ab90-e9250f2e9634/2.jpg",
+  "alt_text": "Stack de Tamaño Muscular",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:55:38.814645+00:00"
+ },
+ {
+  "id": "9c652a22-3df9-4f15-8f91-f8d5371a2144",
+  "product_id": "05d66b67-9e76-40d6-bf50-88ead0892e62",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/05d66b67-9e76-40d6-bf50-88ead0892e62/1.jpg",
+  "alt_text": "100% Pure Platinum Whey. San Nutrition",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:55:41.9248+00:00"
+ },
+ {
+  "id": "23852dfe-1503-4b2e-a963-672c5df19791",
+  "product_id": "05d66b67-9e76-40d6-bf50-88ead0892e62",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/05d66b67-9e76-40d6-bf50-88ead0892e62/2.jpg",
+  "alt_text": "100% Pure Platinum Whey. San Nutrition",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:55:42.424928+00:00"
+ },
+ {
+  "id": "e10d3c2c-19b4-4780-a744-bb24ed5f2d8b",
+  "product_id": "77eee79d-515e-43ae-9d9d-75cec381f950",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/77eee79d-515e-43ae-9d9d-75cec381f950/1.jpg",
+  "alt_text": "The Legendary Pump Stack.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:55:46.444621+00:00"
+ },
+ {
+  "id": "7a747b37-e5fc-4063-8730-c223db1a2209",
+  "product_id": "77eee79d-515e-43ae-9d9d-75cec381f950",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/77eee79d-515e-43ae-9d9d-75cec381f950/2.jpg",
+  "alt_text": "The Legendary Pump Stack.",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T19:55:46.867599+00:00"
+ },
+ {
+  "id": "3e77a77b-e225-4e46-baf8-0701e52c2987",
+  "product_id": "28cfe750-98d1-4680-9984-6178cb33f13a",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/28cfe750-98d1-4680-9984-6178cb33f13a/1.jpg",
+  "alt_text": "Super Pack 5 Oxymetalona 50mg/100 Tabs c/u",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:55:47.692513+00:00"
+ },
+ {
+  "id": "c6bab780-e2f2-422d-933e-8a33ad1e0f96",
+  "product_id": "f9fc7b8e-34f9-49c8-b06a-ddb51d4c56b5",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/f9fc7b8e-34f9-49c8-b06a-ddb51d4c56b5/1.jpg",
+  "alt_text": "CLA 2400 - Elimina la grasa y tonifica los músculos. Advance Nutrition",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:22.929706+00:00"
+ },
+ {
+  "id": "2b2b324d-b943-4395-8b5a-bf95a5ef787d",
+  "product_id": "34d6341c-bfa0-471e-b6b0-5ec9ec25f8af",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/34d6341c-bfa0-471e-b6b0-5ec9ec25f8af/1.jpg",
+  "alt_text": "Dynalan-R3 1200 mcg - Factor de Crecimiento",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T19:56:29.138259+00:00"
+ },
+ {
+  "id": "78e480c0-8ef7-449b-8040-efe4161d9125",
+  "product_id": "e8b4f5d0-2dea-44a7-b2fc-bd2cca0a2500",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/e8b4f5d0-2dea-44a7-b2fc-bd2cca0a2500/1.jpg",
+  "alt_text": "100% Beast Whey - Ayuda aumentar la masa y la fuerza musuclar. BEAST",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:23.212204+00:00"
+ },
+ {
+  "id": "7a3063ad-a55f-4902-b0a4-3fb2250f47e3",
+  "product_id": "e8b4f5d0-2dea-44a7-b2fc-bd2cca0a2500",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/e8b4f5d0-2dea-44a7-b2fc-bd2cca0a2500/2.jpg",
+  "alt_text": "100% Beast Whey - Ayuda aumentar la masa y la fuerza musuclar. BEAST",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:23.212204+00:00"
+ },
+ {
+  "id": "c5bfe1c9-024e-407d-bf8a-8319d0eecfd5",
+  "product_id": "498d064c-a426-459a-a976-e2d945476937",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/498d064c-a426-459a-a976-e2d945476937/1.jpg",
+  "alt_text": "Build-HD - no necesita de fase de carga, como otras creatinas. BPI",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:23.468984+00:00"
+ },
+ {
+  "id": "9df7733b-7db9-4f7d-a01e-6270bb2c0845",
+  "product_id": "9573448c-5f18-44a9-a932-88d4f4db259e",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/9573448c-5f18-44a9-a932-88d4f4db259e/1.jpg",
+  "alt_text": "Super Drive - Energía explosiva y Recuperación más rápida. Gaspari Nutrition",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:23.754497+00:00"
+ },
+ {
+  "id": "4c3c60b8-f731-45d5-94a0-8b4cdbe7debf",
+  "product_id": "0f326c6d-b989-4dfc-ab9b-e50d1545a4c7",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/0f326c6d-b989-4dfc-ab9b-e50d1545a4c7/2.jpg",
+  "alt_text": "Carnivoro 4 lbs - Proteína de Carne 0 Carbos, 0 Grasas y 0 Azucar. Puro Campeon.",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:24.36426+00:00"
+ },
+ {
+  "id": "e6e953dc-3787-40d7-89fc-3b9fc46e195c",
+  "product_id": "0f326c6d-b989-4dfc-ab9b-e50d1545a4c7",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/0f326c6d-b989-4dfc-ab9b-e50d1545a4c7/1.jpg",
+  "alt_text": "Carnivoro 4 lbs - Proteína de Carne 0 Carbos, 0 Grasas y 0 Azucar. Puro Campeon.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:24.36426+00:00"
+ },
+ {
+  "id": "7cdc8b6c-4472-4fcf-af9f-7a3f41f9565c",
+  "product_id": "a9e216b9-1004-45c6-a988-b529fd16fdf6",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/a9e216b9-1004-45c6-a988-b529fd16fdf6/1.jpg",
+  "alt_text": "BCAA 3:1:2 - Aminoacidos ramificados. Muscle Pharm",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:24.937424+00:00"
+ },
+ {
+  "id": "4386a84a-c1d4-4f20-9095-f286d969173a",
+  "product_id": "3a51937b-fe3f-4c7b-a454-f31b24403124",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/3a51937b-fe3f-4c7b-a454-f31b24403124/1.jpg",
+  "alt_text": "100% PLATINUM WHEY 5 LBS ESSENTIALS SERIES. MUSCLETECH",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:25.256927+00:00"
+ },
+ {
+  "id": "9d5133ff-7d43-4d91-bfa8-65263abc76de",
+  "product_id": "421ddd58-ed89-4b80-bdc6-46c6980133e5",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/421ddd58-ed89-4b80-bdc6-46c6980133e5/1.jpg",
+  "alt_text": "L-Carnitine Power - Capsulas de L-Cartinina. San Nutrition",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:25.900307+00:00"
+ },
+ {
+  "id": "3c346765-a13e-4e7b-9d04-ca7e3844417e",
+  "product_id": "421ddd58-ed89-4b80-bdc6-46c6980133e5",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/421ddd58-ed89-4b80-bdc6-46c6980133e5/2.jpg",
+  "alt_text": "L-Carnitine Power - Capsulas de L-Cartinina. San Nutrition",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:25.900307+00:00"
+ },
+ {
+  "id": "145fe237-c25b-48f5-84f7-6e97bdded750",
+  "product_id": "0508974f-dedb-484b-a51f-25e3e81aa688",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/0508974f-dedb-484b-a51f-25e3e81aa688/2.jpg",
+  "alt_text": "Amino-AST 30 Servicios - Aminoacidos para Repuperación y Resistencia - PURO CAMPEON",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:26.36545+00:00"
+ },
+ {
+  "id": "398a1445-646b-4178-b31e-bcc276380a13",
+  "product_id": "0508974f-dedb-484b-a51f-25e3e81aa688",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/0508974f-dedb-484b-a51f-25e3e81aa688/1.jpg",
+  "alt_text": "Amino-AST 30 Servicios - Aminoacidos para Repuperación y Resistencia - PURO CAMPEON",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:26.36545+00:00"
+ },
+ {
+  "id": "b3a0550b-6de2-4fc3-ae72-31879b43b991",
+  "product_id": "e4d57875-10fc-4ade-ba41-bab6d65bd20d",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/e4d57875-10fc-4ade-ba41-bab6d65bd20d/1.jpg",
+  "alt_text": "Creatina 1000 - Micronizada de grado farmaceutico. PURO CAMPEON",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:26.657822+00:00"
+ },
+ {
+  "id": "33671109-d3e9-46ca-9854-265136af1877",
+  "product_id": "e4d57875-10fc-4ade-ba41-bab6d65bd20d",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/e4d57875-10fc-4ade-ba41-bab6d65bd20d/2.jpg",
+  "alt_text": "Creatina 1000 - Micronizada de grado farmaceutico. PURO CAMPEON",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:26.657822+00:00"
+ },
+ {
+  "id": "7affe152-a6ba-4728-829f-7834e3380fa7",
+  "product_id": "0dbae4e8-9022-4eae-b54f-a36f0a9d0c14",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/0dbae4e8-9022-4eae-b54f-a36f0a9d0c14/2.jpg",
+  "alt_text": "Proteina XT - Excelente Proteína de Liberación Prolongada. PURO CAMPEON",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:26.964384+00:00"
+ },
+ {
+  "id": "72e7b4c9-6484-4c94-a066-b7e19bc48c3a",
+  "product_id": "0dbae4e8-9022-4eae-b54f-a36f0a9d0c14",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/0dbae4e8-9022-4eae-b54f-a36f0a9d0c14/1.jpg",
+  "alt_text": "Proteina XT - Excelente Proteína de Liberación Prolongada. PURO CAMPEON",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:26.964384+00:00"
+ },
+ {
+  "id": "f8176fcb-53cb-4d72-bd36-6eb8248588ff",
+  "product_id": "17b6e03b-6240-44a8-b285-4c24d11a0cf0",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/17b6e03b-6240-44a8-b285-4c24d11a0cf0/1.jpg",
+  "alt_text": "Shaker Cyclo - Mezclador 3 en 1 en 4 colores. MDN Sports",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:27.635499+00:00"
+ },
+ {
+  "id": "109eac5b-5ab4-4754-b64b-dbc2a03cf197",
+  "product_id": "17b6e03b-6240-44a8-b285-4c24d11a0cf0",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/17b6e03b-6240-44a8-b285-4c24d11a0cf0/2.jpg",
+  "alt_text": "Shaker Cyclo - Mezclador 3 en 1 en 4 colores. MDN Sports",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:27.635499+00:00"
+ },
+ {
+  "id": "a9c46e6f-e422-42fb-bd8e-ceb97257da7b",
+  "product_id": "f252e7b4-beba-4de2-8e62-b3ad0ec16ba7",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/f252e7b4-beba-4de2-8e62-b3ad0ec16ba7/2.jpg",
+  "alt_text": "Carnivor Raging Bull - Construye musculo magro! - MuscleMeds",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:27.957005+00:00"
+ },
+ {
+  "id": "74164332-f21f-490e-abd2-6b39d0ca6366",
+  "product_id": "f252e7b4-beba-4de2-8e62-b3ad0ec16ba7",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/f252e7b4-beba-4de2-8e62-b3ad0ec16ba7/1.jpg",
+  "alt_text": "Carnivor Raging Bull - Construye musculo magro! - MuscleMeds",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:27.957005+00:00"
+ },
+ {
+  "id": "b86c548c-1456-4452-9e5e-2071ac21f391",
+  "product_id": "0d78cb0f-fb7f-443c-8319-5cdf32225f0e",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/0d78cb0f-fb7f-443c-8319-5cdf32225f0e/1.jpg",
+  "alt_text": "Nova Tafil 20 - Tadalafil 20 mg Cialis 10 tabletas. Nova Meds.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T20:32:26.347137+00:00"
+ },
+ {
+  "id": "167e616d-ada7-4277-a181-395b4664a738",
+  "product_id": "1a4ad863-4ca5-4951-b615-68445de5f919",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/1a4ad863-4ca5-4951-b615-68445de5f919/1.jpg",
+  "alt_text": "BCAA Complex 180 caps 2200mg - Aminoácidos Ramificados. Dymatize",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:28.325177+00:00"
+ },
+ {
+  "id": "b1ba829c-fbb8-43c3-8b59-a8a405f7547b",
+  "product_id": "1a4ad863-4ca5-4951-b615-68445de5f919",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/1a4ad863-4ca5-4951-b615-68445de5f919/2.jpg",
+  "alt_text": "BCAA Complex 180 caps 2200mg - Aminoácidos Ramificados. Dymatize",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-30T20:04:28.325177+00:00"
+ },
+ {
+  "id": "cf75fa12-366a-483f-b660-0ae95f0ea52b",
+  "product_id": "9f9dc518-532f-4e82-b4d0-14c145a31797",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/9f9dc518-532f-4e82-b4d0-14c145a31797/1.jpg",
+  "alt_text": "SBS Man - Tratamiento para la disfunción sexual masculina.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T20:32:38.668007+00:00"
+ },
+ {
+  "id": "e39d3d50-aad3-4d9a-b503-bfa3d9f8150e",
+  "product_id": "9f9dc518-532f-4e82-b4d0-14c145a31797",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/9f9dc518-532f-4e82-b4d0-14c145a31797/2.jpg",
+  "alt_text": "SBS Man - Tratamiento para la disfunción sexual masculina.",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T20:32:39.372869+00:00"
+ },
+ {
+  "id": "eeb4835c-b608-4524-a684-819624b14a83",
+  "product_id": "619b6fa6-3a7d-4e61-a1ef-3883f5aa4038",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/619b6fa6-3a7d-4e61-a1ef-3883f5aa4038/2.jpg",
+  "alt_text": "SBS Fem - Tratamiento para la mejora sexual femenina.",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T20:32:40.86538+00:00"
+ },
+ {
+  "id": "97a940b2-ddad-449d-962d-2db03cb4f175",
+  "product_id": "619b6fa6-3a7d-4e61-a1ef-3883f5aa4038",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/619b6fa6-3a7d-4e61-a1ef-3883f5aa4038/1.jpg",
+  "alt_text": "SBS Fem - Tratamiento para la mejora sexual femenina.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T20:32:40.188989+00:00"
+ },
+ {
+  "id": "6ce2e68e-4008-41b4-89fc-b254d67882ec",
+  "product_id": "be4b3449-6405-4d17-8233-9cc8be981c91",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/be4b3449-6405-4d17-8233-9cc8be981c91/1.jpg",
+  "alt_text": "SBS S.O.S. - Inhibidor Temporal del Hambre hasta 2 horas.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T20:32:41.87067+00:00"
+ },
+ {
+  "id": "fc773c2f-82dd-4943-8e77-680bc16f6c89",
+  "product_id": "be4b3449-6405-4d17-8233-9cc8be981c91",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/be4b3449-6405-4d17-8233-9cc8be981c91/2.jpg",
+  "alt_text": "SBS S.O.S. - Inhibidor Temporal del Hambre hasta 2 horas.",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T20:32:42.599296+00:00"
+ },
+ {
+  "id": "eb37aebf-54c4-4cb8-9e89-90b6cc511199",
+  "product_id": "510475f8-b171-4538-8598-764d311a5691",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/510475f8-b171-4538-8598-764d311a5691/1.jpg",
+  "alt_text": "SBS Varitrex - Tratamiento para varices y celulitis.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T20:32:43.460065+00:00"
+ },
+ {
+  "id": "61d8c537-421e-4953-a4ba-a1cd3577ef29",
+  "product_id": "510475f8-b171-4538-8598-764d311a5691",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/510475f8-b171-4538-8598-764d311a5691/2.jpg",
+  "alt_text": "SBS Varitrex - Tratamiento para varices y celulitis.",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-08T20:32:44.178198+00:00"
+ },
+ {
+  "id": "edc607c4-6bf7-4da8-8d93-d761f0392aa7",
+  "product_id": "29d2b57b-a7ef-4089-9a31-0215354685f4",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/29d2b57b-a7ef-4089-9a31-0215354685f4/1.jpg",
+  "alt_text": "Reco-HD Hardcore 12-1-1 Recuperador BCAAs + Glutamina + Electrolitos.",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:28.934037+00:00"
+ },
+ {
+  "id": "141c7b9a-7453-4817-8f22-ad789bd29f30",
+  "product_id": "4791f9d6-58ac-40f1-8ebb-9385ba9aea67",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/4791f9d6-58ac-40f1-8ebb-9385ba9aea67/1.jpg",
+  "alt_text": "Pre WOD - Producto a base de Beta Alanina y Arginina. NST",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:29.218103+00:00"
+ },
+ {
+  "id": "5dba9cd9-801b-4a8f-8360-a9efa756a86f",
+  "product_id": "d6e00490-90ec-4385-a85a-de920fa07501",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/d6e00490-90ec-4385-a85a-de920fa07501/1.jpg",
+  "alt_text": "Glutamina Euphoric 1 Kg - Construye fibras musculares al máximo!",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:29.538864+00:00"
+ },
+ {
+  "id": "8e1496ce-198d-4f9f-96a1-39c5b441dd4e",
+  "product_id": "b832925d-01be-4ab2-b41c-0560e3b07482",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/b832925d-01be-4ab2-b41c-0560e3b07482/1.jpg",
+  "alt_text": "Oxyplex 50 - Oximetalona 50 mg 60 Tabs. XT LABS Original",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T20:34:59.048746+00:00"
+ },
+ {
+  "id": "4a7d2c54-deb6-427c-bda1-8e5e22f6d48c",
+  "product_id": "383c5bb6-4158-412c-961a-033a69b45e8a",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/383c5bb6-4158-412c-961a-033a69b45e8a/1.jpg",
+  "alt_text": "Trenboplex 30 tabletas - Methyl Trembolona 1 mg . XT LABS Original",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T20:35:00.53299+00:00"
+ },
+ {
+  "id": "cb089cf7-db6e-452c-acff-d3cf5ab8b76a",
+  "product_id": "946749bb-d36e-4680-b5e8-e11ff98e8d48",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/946749bb-d36e-4680-b5e8-e11ff98e8d48/1.jpg",
+  "alt_text": "Trenboplex 100 - Trembolona 100 mg / 10 ml. XT LABS Original",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-08T20:35:02.590163+00:00"
+ },
+ {
+  "id": "efe00416-0022-4f28-ab60-550c98f43cd0",
+  "product_id": "223afa0b-d2d4-4e21-be9d-c9f1251adc05",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/223afa0b-d2d4-4e21-be9d-c9f1251adc05/1.jpg",
+  "alt_text": "CLA FREAK - beneficios en la quema de grasa. Freak Labz",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:30.14026+00:00"
+ },
+ {
+  "id": "3d976da0-733f-4d60-b166-2f2d7891d393",
+  "product_id": "e3def7ae-d183-4b55-9dcd-cb876f48440a",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/e3def7ae-d183-4b55-9dcd-cb876f48440a/1.jpg",
+  "alt_text": "Glutamina - es uno de los veinte aminoácidos o los bloques huecos que componen las proteínas. Innovation Labs",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:30.445579+00:00"
+ },
+ {
+  "id": "a39044bf-e955-439c-8f6d-31f932db47d6",
+  "product_id": "fcebc52d-a69d-443c-81be-645a7288911e",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/fcebc52d-a69d-443c-81be-645a7288911e/2.jpg",
+  "alt_text": "ABS CUT EXTREME - Te ayudará a lograr una máxima definición muscular. XT GOLD",
+  "display_order": 1,
+  "is_primary": true,
+  "created_at": "2026-10-30T20:04:30.727042+00:00"
+ },
+ {
+  "id": "d812d3a8-b01b-4342-ad1a-2cb3f9ee30b3",
+  "product_id": "dcd0666c-6396-4767-9560-4fde9b6394ae",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/dcd0666c-6396-4767-9560-4fde9b6394ae/2.gif",
+  "alt_text": "Amino 1 de Muscle Pharm - Aminoacidos en polvo",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:43:54.624278+00:00"
+ },
+ {
+  "id": "0224d99d-7ca4-49a8-ae13-ddd5d240b3df",
+  "product_id": "38fb03b1-ca02-4498-ad52-11ae6796825f",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/38fb03b1-ca02-4498-ad52-11ae6796825f/2.jpg",
+  "alt_text": "Amino-Tab XS - alta calidad desarrollado para mejorar la síntesis de proteína. Ronnie Coleman",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:43:54.91201+00:00"
+ },
+ {
+  "id": "655fd1e0-bc26-4b99-bf16-500ba028b5cf",
+  "product_id": "38fb03b1-ca02-4498-ad52-11ae6796825f",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/38fb03b1-ca02-4498-ad52-11ae6796825f/3.jpg",
+  "alt_text": "Amino-Tab XS - alta calidad desarrollado para mejorar la síntesis de proteína. Ronnie Coleman",
+  "display_order": 3,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:43:54.91201+00:00"
+ },
+ {
+  "id": "9c4b69c7-2751-4a32-9d21-8afebafea1da",
+  "product_id": "8c198a87-b607-464d-b677-0b579b6f7ee1",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/8c198a87-b607-464d-b677-0b579b6f7ee1/2.jpg",
+  "alt_text": "Mutant BCAA - Aminoácidos ramificados solubles. Mutant",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:44:00.275632+00:00"
+ },
+ {
+  "id": "3a3d0d65-acd8-40cf-be20-658be314af91",
+  "product_id": "8af4b4b4-93d5-49f8-a52b-83da565e575c",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/8af4b4b4-93d5-49f8-a52b-83da565e575c/2.jpg",
+  "alt_text": "GAINER XS 10LBS - 60 gramos de proteina - Ronnie Coleman",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:44:03.538159+00:00"
+ },
+ {
+  "id": "d0d02a70-e572-4195-865c-067acb4d39c1",
+  "product_id": "8af4b4b4-93d5-49f8-a52b-83da565e575c",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/8af4b4b4-93d5-49f8-a52b-83da565e575c/3.jpg",
+  "alt_text": "GAINER XS 10LBS - 60 gramos de proteina - Ronnie Coleman",
+  "display_order": 3,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:44:03.538159+00:00"
+ },
+ {
+  "id": "af167652-b0ae-4a12-92be-7e8df466b45a",
+  "product_id": "9bd7c3f4-d53a-434b-b46e-08348965d20b",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/9bd7c3f4-d53a-434b-b46e-08348965d20b/2.jpg",
+  "alt_text": "King Carb XS - mejorar el rendimiento y mejorar la recuperación muscular. Ronnie Coleman",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:44:03.813026+00:00"
+ },
+ {
+  "id": "1ebbfb17-b1d1-42c3-81b8-f01ff2deee94",
+  "product_id": "9bd7c3f4-d53a-434b-b46e-08348965d20b",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/9bd7c3f4-d53a-434b-b46e-08348965d20b/3.jpg",
+  "alt_text": "King Carb XS - mejorar el rendimiento y mejorar la recuperación muscular. Ronnie Coleman",
+  "display_order": 3,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:44:03.813026+00:00"
+ },
+ {
+  "id": "d3e66e68-c1e4-4742-ac5f-dbf704a7ff0a",
+  "product_id": "57219686-b8ba-40df-8f69-f948bf2c0f86",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/57219686-b8ba-40df-8f69-f948bf2c0f86/2.jpg",
+  "alt_text": "Glutamine Drive Black 300 gr - Repara las fibras musculares y promueve el cremiento. Nutrex.",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:44:06.336863+00:00"
+ },
+ {
+  "id": "b85d8281-8b97-439d-b9dd-d09fd863ff27",
+  "product_id": "fc876cc9-7bd6-4922-9eba-7fc75fce9034",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/fc876cc9-7bd6-4922-9eba-7fc75fce9034/2.jpg",
+  "alt_text": "Muscle Martini 60 Serv Recuperador Post-entrenamiento. Evita catabolismo. GAT",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:44:07.160571+00:00"
+ },
+ {
+  "id": "da93227a-e576-4615-9484-a70aa6d02d16",
+  "product_id": "fc876cc9-7bd6-4922-9eba-7fc75fce9034",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/fc876cc9-7bd6-4922-9eba-7fc75fce9034/3.jpg",
+  "alt_text": "Muscle Martini 60 Serv Recuperador Post-entrenamiento. Evita catabolismo. GAT",
+  "display_order": 3,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:44:07.160571+00:00"
+ },
+ {
+  "id": "003c7252-dfdd-4865-b3ad-5aba21f224df",
+  "product_id": "70f7b28a-7e8b-483c-9d2c-42f139ffbaec",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/70f7b28a-7e8b-483c-9d2c-42f139ffbaec/2.jpg",
+  "alt_text": "Pre-XS - Pre entrenamiento de energía extrema 30 Srv - Ronnie Coleman",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:44:14.396419+00:00"
+ },
+ {
+  "id": "dd244bb7-7303-4e39-a2ff-153032d3895e",
+  "product_id": "6f4e64d1-0888-4c81-aab4-017bf4049b77",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/6f4e64d1-0888-4c81-aab4-017bf4049b77/2.jpg",
+  "alt_text": "100% whey protein - Construye un músculo magro mejor que el suero regular.Muscletech",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:44:17.129938+00:00"
+ },
+ {
+  "id": "1f5addca-aa56-4789-9fcb-8f1c87e34f33",
+  "product_id": "6f4e64d1-0888-4c81-aab4-017bf4049b77",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/6f4e64d1-0888-4c81-aab4-017bf4049b77/3.jpg",
+  "alt_text": "100% whey protein - Construye un músculo magro mejor que el suero regular.Muscletech",
+  "display_order": 3,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:44:17.129938+00:00"
+ },
+ {
+  "id": "c3a917e6-f402-4ebb-a10b-8e5a2b3afaf6",
+  "product_id": "b18cf80d-c447-429f-8bed-0a39cc64e4f2",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/b18cf80d-c447-429f-8bed-0a39cc64e4f2/2.jpg",
+  "alt_text": "Quantum Protein 2.2 lbs - Insane Labz",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:44:20.948121+00:00"
+ },
+ {
+  "id": "e8397689-2197-4cda-8d72-2fdb48d05a3b",
+  "product_id": "b18cf80d-c447-429f-8bed-0a39cc64e4f2",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/b18cf80d-c447-429f-8bed-0a39cc64e4f2/3.jpg",
+  "alt_text": "Quantum Protein 2.2 lbs - Insane Labz",
+  "display_order": 3,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:44:20.948121+00:00"
+ },
+ {
+  "id": "9e8dfee3-5469-4bb5-aaf5-bc08ebcbcd20",
+  "product_id": "193cb2e9-9c74-447f-8d91-72abc5d187a0",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/193cb2e9-9c74-447f-8d91-72abc5d187a0/2.jpg",
+  "alt_text": "Whey XS Bote 5 Lbs - 20 gramos de proteína de suero de leche de alta calidad - Ronnie Coleman",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:44:23.052057+00:00"
+ },
+ {
+  "id": "b0566b93-4554-4b21-9ddb-879499f3ba73",
+  "product_id": "bda0c7d0-6ce2-499d-95d1-db8a9bef77a3",
+  "image_url": "https://ehtrmfxxohodoutrvrvy.supabase.co/storage/v1/object/public/products/bda0c7d0-6ce2-499d-95d1-db8a9bef77a3/2.png",
+  "alt_text": "L-Carnitine GAT - Carnitina Liquida con 1500 mg.",
+  "display_order": 2,
+  "is_primary": false,
+  "created_at": "2026-10-13T19:44:25.063799+00:00"
  }
 ]

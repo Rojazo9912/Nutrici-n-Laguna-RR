@@ -4,12 +4,13 @@ import React, { useState } from 'react';
 import type { Product } from '@/types/database.types';
 import { useStore } from '@/components/StoreProvider';
 import { availableStock, unitPrice } from '@/lib/commerce';
-import { ShieldCheck, ShoppingCart, Check, RefreshCw, AlertCircle, ArrowLeft, Truck, Award } from 'lucide-react';
+import { buildProductWhatsAppMessage, buildWhatsAppUrl } from '@/lib/whatsapp';
+import { ShieldCheck, ShoppingCart, Check, RefreshCw, ArrowLeft, Truck, Award, MessageCircle } from 'lucide-react';
 import Link from 'next/link';
 import FavoriteButton from '@/components/FavoriteButton';
 
 export default function ProductDetail({ product }: { product: Product }) {
-  const { add } = useStore();
+  const { add, whatsapp } = useStore();
   const [selectedVariantIndex, setSelectedVariantIndex] = useState(0);
   const [added, setAdded] = useState(false);
 
@@ -45,11 +46,22 @@ export default function ProductDetail({ product }: { product: Product }) {
               </span>
             </div>
 
-            <img
-              src={product.images?.[0]?.image_url || 'https://images.unsplash.com/photo-1579722821273-0f6c7d44362f?auto=format&fit=crop&q=80&w=800'}
-              alt={product.name}
-              className="w-full h-full object-contain max-h-[420px]"
-            />
+            {product.images?.[0]?.image_url ? (
+              <img
+                src={product.images[0].image_url}
+                alt={product.name}
+                className="w-full h-full object-contain max-h-[420px]"
+              />
+            ) : (
+              <div className="flex flex-col items-center justify-center gap-3 text-center">
+                <div className="w-24 h-24 rounded-full overflow-hidden border border-red-600/60 bg-black shadow-xl">
+                  <img src="/logo.jpg" alt="Nutrición Laguna RR" className="w-full h-full object-cover" />
+                </div>
+                <span className="text-xs font-bold uppercase tracking-widest text-slate-400">
+                  {product.brand?.name || 'Nutrición Laguna RR'}
+                </span>
+              </div>
+            )}
           </div>
 
           {/* Consumable Lot & Expiration Card (PRD Section 3.5 & 5.0 Requirement) */}
@@ -149,6 +161,25 @@ export default function ProductDetail({ product }: { product: Product }) {
                 </>
               )}
             </button>
+
+            {whatsapp.enabled && whatsapp.phone && (
+              <a
+                href={buildWhatsAppUrl(
+                  whatsapp.phone,
+                  buildProductWhatsAppMessage(
+                    product,
+                    selectedVariant,
+                    typeof window !== 'undefined' ? window.location.href : undefined
+                  )
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 w-full py-3.5 rounded-xl border border-emerald-500/40 bg-emerald-950/40 hover:bg-emerald-900/50 text-emerald-300 font-bold text-sm transition-all flex items-center justify-center gap-2"
+              >
+                <MessageCircle className="w-4 h-4" />
+                <span>Preguntar por este suplemento en WhatsApp</span>
+              </a>
+            )}
           </div>
 
           <FavoriteButton productId={product.id} />
