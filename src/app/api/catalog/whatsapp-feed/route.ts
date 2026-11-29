@@ -31,7 +31,7 @@ export async function GET(request: Request) {
       headers['Cache-Control'] = 'no-store';
     }
 
-    return new NextResponse('\uFEFF' + csv, { status: 200, headers });
+    return new NextResponse(csv, { status: 200, headers });
   } catch (error) {
     return errorResponse(error);
   }

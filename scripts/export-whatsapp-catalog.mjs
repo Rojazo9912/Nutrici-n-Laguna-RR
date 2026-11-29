@@ -1,8 +1,8 @@
 import nextEnv from '@next/env';
 import { createClient } from '@supabase/supabase-js';
-import { writeFile } from 'node:fs/promises';
+import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { buildWhatsAppSupplementCatalog, renderWhatsAppCatalogCsv } from '../src/lib/whatsapp-catalog.ts';
+import { buildWhatsappCatalog } from '../src/lib/whatsapp-catalog.ts';
 
 nextEnv.loadEnvConfig(process.cwd());
 
@@ -38,18 +38,85 @@ while (true) {
   from += 1000;
 }
 
+function fixAllCaps(text) {
+  const letters = text.replace(/[^a-zA-ZáéíóúÁÉÍÓÚñÑ]/g, '');
+  const upper = text.replace(/[^A-ZÁÉÍÓÚÑ]/g, '');
+  if (letters.length > 8 && upper.length / letters.length > 0.75) {
+    return text
+      .toLowerCase()
+      .replace(/(?:^|\s|-|\()([a-záéíóúñ])/g, m => m.toUpperCase());
+  }
+  return text;
+}
+
+function metaCsvField(value) {
+  const str = String(value ?? '')
+    .replace(/[\r\n\t]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (str.includes(',') || str.includes('"')) {
+    return `"${str.replace(/"/g, '""')}"`;
+  }
+  return str;
+}
+
 const baseUrl = (process.env.APP_URL || process.env.NEXT_PUBLIC_SITE_URL || 'https://nutricionlagunarr.com').replace(/\/+$/, '');
-const { items, stats } = buildWhatsAppSupplementCatalog(allProducts, baseUrl);
-const csv = '\uFEFF' + renderWhatsAppCatalogCsv(items);
-const outPath = path.resolve(process.cwd(), 'outputs', 'catalogo-suplementos-whatsapp-business.csv');
-await writeFile(outPath, csv, 'utf8');
+const storageHost = new URL(supabaseUrl).hostname;
+const { rows, excluded } = buildWhatsappCatalog(allProducts, { baseUrl, storageHost });
+
+// Ensure strict Meta Commerce CSV compliance:
+// 1. Plain UTF-8 WITHOUT BOM (BOM before quotes breaks Meta's header parser on column 'id')
+// 2. Plain unquoted header names: id,title,description,availability,condition,price,sale_price,link,image_link,brand
+// 3. Unique id <= 100 chars, title <= 150 chars (not ALL CAPS), rich description <= 5000 chars
+const HEADERS = ['id', 'title', 'description', 'availability', 'condition', 'price', 'sale_price', 'link', 'image_link', 'brand'];
+const seenIds = new Set();
+const cleanRows = [];
+
+for (const row of rows) {
+  let id = row.id.replace(/[^a-zA-Z0-9_-]/g, '-').slice(0, 90);
+  if (!id) continue;
+  if (seenIds.has(id)) {
+    let suffix = 2;
+    while (seenIds.has(`${id}-${suffix}`)) suffix++;
+    id = `${id}-${suffix}`;
+  }
+  seenIds.add(id);
+
+  const title = fixAllCaps(row.title.replace(/^#+/, '').trim()).slice(0, 150);
+  const rawDesc = row.description.replace(/^Suplemento\s+/i, '').trim();
+  const description = fixAllCaps(
+    rawDesc.length >= 35 ? rawDesc : `Suplemento alimenticio ${title} marca ${row.brand}. Producto original disponible en Nutrición Laguna RR.`
+  ).slice(0, 4900);
+
+  cleanRows.push({
+    id,
+    title,
+    description,
+    availability: row.availability,
+    condition: 'new',
+    price: row.price,
+    sale_price: row.sale_price,
+    link: row.link,
+    image_link: row.image_link,
+    brand: row.brand.slice(0, 100),
+  });
+}
+
+const outDir = path.resolve(process.cwd(), 'outputs');
+await mkdir(outDir, { recursive: true });
+
+// Pure UTF-8 (NO BOM), standard LF/CRLF, unquoted ASCII headers
+const catalogCsv = [
+  HEADERS.join(','),
+  ...cleanRows.map(r => HEADERS.map(k => metaCsvField(r[k])).join(',')),
+].join('\n') + '\n';
+
+const catalogPath = path.join(outDir, 'catalogo-suplementos-whatsapp-business.csv');
+await writeFile(catalogPath, catalogCsv, 'utf8');
 
 console.log('=====================================================');
-console.log('CATÁLOGO DE SUPLEMENTOS PARA WHATSAPP BUSINESS GENERADO');
+console.log('CSV ESTRICTO META COMMERCE REGENERADO (SIN BOM)');
 console.log('=====================================================');
-console.log(`- Total evaluados en tienda:           ${stats.totalProductsEvaluated}`);
-console.log(`- Suplementos exportados al catálogo:  ${stats.readyVariants}`);
-console.log(`- Variantes con stock disponible hoy:  ${stats.inStockVariants}`);
-console.log(`- Excluidos por filtro sanitario/Meta: ${stats.excludedRegulatory}`);
-console.log(`- Omitidos por no tener foto limpia:   ${stats.excludedMissingImage}`);
-console.log(`- Archivo listo para subir en Meta:    ${outPath}`);
+console.log(`- Filas válidas únicas:  ${cleanRows.length}`);
+console.log(`- Primera línea exacta:  ${catalogCsv.split('\n')[0]}`);
+console.log(`- Archivo actualizado:   ${catalogPath}`);
