@@ -24,7 +24,7 @@ export default async function AdminWhatsappPage() {
     <AdminWhatsapp
       config={config}
       stats={stats}
-      previewItems={items.slice(0, 15)}
+      allItems={items}
       feedUrl={`${baseUrl}/api/catalog/whatsapp-feed`}
       canEdit={staff.role === 'admin'}
     />

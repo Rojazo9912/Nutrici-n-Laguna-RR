@@ -139,6 +139,126 @@ export type WhatsAppCatalogBuildResult = {
   };
 };
 
+const TIER_1_BRANDS = new Set([
+  'on / optimum nutrition',
+  'optimum nutrition',
+  'dymatize',
+  'bsn',
+  'mutant',
+  'insane labz',
+  'gat',
+  'cellucor',
+  "nature's best",
+  'muscletech',
+  'bpi sports',
+  'universal nutrition',
+  'musclemeds',
+  'ronnie coleman',
+  'nutrex',
+  'mdn sports',
+]);
+
+const TIER_2_BRANDS = new Set([
+  'labrada',
+  'gaspari nutrition',
+  'muscle pharm / arnold series',
+  'cytosport',
+  'met-rx',
+  'usp labs',
+  'mhp',
+  'vpx',
+  'iss / oh yeah!',
+  'san nutrition',
+  'betancourt nutrition',
+  'beast sports',
+  'grenade',
+  'inner armour',
+  'jay cutler',
+  'fit miss',
+]);
+
+const BLOCKED_MANUAL_BRANDS =
+  /omega\s*1|xt\s*labs|nova\s*meds|olimpo|dragon\s*power|nextreme|bravaria|mesoestetic|armesso|it-pharma|laguna\s*labs|protan|\bbhp\b/i;
+
+const EXTRA_MANUAL_RISK =
+  /\b(hydroxycut|lipo\s*6|lipo-6|thermo|burn|burner|shred|ripped|fat|test|testo|tribulus|dhea|zma|horny|yohimb|diuret|water\s*out|aromat|estrogen)\b/i;
+
+/** Formats a clean, mobile-friendly title for WhatsApp Business Catalog cards. */
+export function formatShortWhatsAppTitle(rawTitle: string, brand: string): string {
+  const cleaned = rawTitle.replace(/^#+/, '').replace(/\s+/g, ' ').trim();
+  const dashIdx = cleaned.indexOf(' - ');
+  let core = cleaned;
+  if (dashIdx > 4) {
+    const left = cleaned.slice(0, dashIdx).trim();
+    const right = cleaned.slice(dashIdx + 3).trim();
+    if (right.length > 22) {
+      core = left;
+    }
+  }
+  const shortBrand = brand === 'ON / Optimum Nutrition' ? 'Optimum Nutrition' : brand.split('/')[0].trim();
+  if (shortBrand && !normalize(core).includes(normalize(shortBrand)) && core.length + shortBrand.length + 3 <= 85) {
+    return `${core} · ${shortBrand}`;
+  }
+  return clip(core, 90);
+}
+
+/**
+ * Selects and ranks the best commercial supplements (up to `limit`, default 250),
+ * deduplicated to 1 per base product, prioritizing Tier-1 brands and high-demand categories
+ * (Proteínas, Creatinas, Pre-entrenos, Ganadores, BCAAs) while avoiding risky brands/claims.
+ */
+export function curateTopWhatsAppSupplements<
+  T extends {
+    id: string;
+    item_group_id: string;
+    title: string;
+    description: string;
+    brand: string;
+    availability: string;
+    image_link: string;
+  },
+>(items: T[], limit = 250): T[] {
+  const seenGroups = new Set<string>();
+  const scored: { item: T; score: number }[] = [];
+
+  for (const item of items) {
+    const groupKey = item.item_group_id || item.id;
+    if (seenGroups.has(groupKey)) continue;
+    if (BLOCKED_MANUAL_BRANDS.test(item.brand)) continue;
+    if (EXTRA_MANUAL_RISK.test(`${item.title} ${item.description}`)) continue;
+
+    const brandNorm = item.brand.trim().toLowerCase();
+    let score = 0;
+    if (TIER_1_BRANDS.has(brandNorm)) score += 100;
+    else if (TIER_2_BRANDS.has(brandNorm)) score += 60;
+    else score += 15;
+
+    const text = normalize(`${item.title} ${item.description}`);
+    if (/whey|isolate|iso[- ]?100|isopure|gold standard|syntha|nitro[- ]?tech|carnivor|casein|protein|proteina/.test(text)) {
+      score += 50;
+    } else if (/creatin|cell[- ]?tech/.test(text)) {
+      score += 45;
+    } else if (/psychotic|nitraflex|\bc4\b|xplode|vortex|1\.?m\.?r|madness|fury|anarchy|yea buddy|blitz|pre[- ]?workout|pre[- ]?entren/.test(text)) {
+      score += 40;
+    } else if (/mass|gainer|jumbo/.test(text)) {
+      score += 35;
+    } else if (/bcaa|amino|glutamin|\beaa\b/.test(text)) {
+      score += 30;
+    } else if (/animal pak|animal flex|opti[- ]?men|opti[- ]?women|omega|vitamin|colageno|collagen/.test(text)) {
+      score += 25;
+    }
+
+    if (item.availability === 'in stock') score += 15;
+    if (/meta-hd|hd-1/i.test(item.image_link)) score += 10;
+
+    seenGroups.add(groupKey);
+    scored.push({ item, score });
+  }
+
+  scored.sort((a, b) => b.score - a.score || a.item.brand.localeCompare(b.item.brand) || a.item.title.localeCompare(b.item.title));
+  return scored.slice(0, limit).map(entry => entry.item);
+}
+
 export function isPermittedSupplementForWhatsApp(
   product: Pick<Product, 'name' | 'description_short' | 'description_long' | 'commercial_status' | 'regulatory_status'> & { category?: { name?: string } | null }
 ): boolean {

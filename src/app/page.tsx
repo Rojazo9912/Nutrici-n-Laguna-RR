@@ -46,8 +46,8 @@ export default function HomePage() {
 
       const aUrl = a.images?.[0]?.image_url || '';
       const bUrl = b.images?.[0]?.image_url || '';
-      const aRank = /(hd-1|official-clean|web-1)\./i.test(aUrl) ? 2 : aUrl ? 1 : 0;
-      const bRank = /(hd-1|official-clean|web-1)\./i.test(bUrl) ? 2 : bUrl ? 1 : 0;
+      const aRank = /(meta-hd|hd-1|official-clean|web-1)\./i.test(aUrl) ? 2 : aUrl ? 1 : 0;
+      const bRank = /(meta-hd|hd-1|official-clean|web-1)\./i.test(bUrl) ? 2 : bUrl ? 1 : 0;
       if (aRank !== bRank) return bRank - aRank;
 
       const aPromo = a.price_promo && a.price_promo < a.price_regular ? 1 : 0;

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildWhatsappCatalog } from '../src/lib/whatsapp-catalog';
+import { buildWhatsappCatalog, curateTopWhatsAppSupplements, formatShortWhatsAppTitle } from '../src/lib/whatsapp-catalog';
 import type { Product } from '../src/types/database.types';
 
 const host = 'abc.supabase.co';
@@ -44,4 +44,54 @@ test('risky, unbranded, unapproved or third-party-image products are excluded wi
     assert.equal(rows.length, 0, JSON.stringify(over));
     assert.match(excluded[0].motivo, reason);
   }
+});
+
+test('curateTopWhatsAppSupplements deduplicates variants, filters underground brands and prioritizes top brands', () => {
+  const sample = [
+    {
+      id: 'SKU-1A',
+      item_group_id: 'whey-on',
+      title: '100% Whey Gold Standard 5 Lbs - 24 gr de proteína creadora de masa muscular. ON',
+      description: 'Proteína de suero',
+      brand: 'ON / Optimum Nutrition',
+      availability: 'in stock',
+      image_link: 'https://abc.supabase.co/meta-hd.jpg',
+    },
+    {
+      id: 'SKU-1B',
+      item_group_id: 'whey-on',
+      title: '100% Whey Gold Standard 5 Lbs Vainilla',
+      description: 'Proteína de suero',
+      brand: 'ON / Optimum Nutrition',
+      availability: 'in stock',
+      image_link: 'https://abc.supabase.co/meta-hd.jpg',
+    },
+    {
+      id: 'SKU-BLOCKED',
+      item_group_id: 'omega-pharma',
+      title: 'Omega 1 Complex',
+      description: 'Suplemento',
+      brand: 'OMEGA 1 PHARMA',
+      availability: 'in stock',
+      image_link: 'https://abc.supabase.co/meta-hd.jpg',
+    },
+    {
+      id: 'SKU-OTHER',
+      item_group_id: 'other-vit',
+      title: 'Vitamina C 500mg',
+      description: 'Vitamina diaria',
+      brand: 'Marca Local',
+      availability: 'in stock',
+      image_link: 'https://abc.supabase.co/img.jpg',
+    },
+  ];
+
+  const curated = curateTopWhatsAppSupplements(sample, 250);
+  assert.equal(curated.length, 2);
+  assert.equal(curated[0].id, 'SKU-1A');
+  assert.equal(curated[1].id, 'SKU-OTHER');
+  assert.equal(
+    formatShortWhatsAppTitle(sample[0].title, sample[0].brand),
+    '100% Whey Gold Standard 5 Lbs · Optimum Nutrition'
+  );
 });

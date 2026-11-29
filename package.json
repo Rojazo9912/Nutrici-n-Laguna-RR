@@ -11,6 +11,7 @@
     "check:setup": "node scripts/check-setup.mjs",
     "db:migrate": "node scripts/migrate.mjs",
     "whatsapp:catalog": "node --import tsx scripts/export-whatsapp-catalog.mjs",
+    "whatsapp:manual": "node --import tsx scripts/build-whatsapp-manual-kit.mjs",
     "test:http": "node tests/http-smoke.mjs"
   },
   "dependencies": {
